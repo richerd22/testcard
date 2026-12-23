@@ -1,0 +1,93 @@
+[
+ {
+  "date": "1949",
+  "label": "First Soviet charts",
+  "detail": "The USSR's first test tables appear, in the black-and-white era.",
+  "source_url": "https://www.techinsider.ru/technologies/1687093-kartinka-so-zvukom-chto-oznachala-tablica-kotoruyu-ranshe-pokazyvali-na-tv-vo-vremya-profilaktiki/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1953",
+  "label": "France's horse",
+  "detail": "RTF puts one of the Marly horses on its test card, by one French account.",
+  "source_url": "https://www.vivelapub.fr/retrospective-la-mire-tv/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1958",
+  "label": "A Swiss card drops a word",
+  "detail": "The PTT's new double-circle card leaves off \"Television\" as redundant.",
+  "source_url": "https://blog.nationalmuseum.ch/en/2021/07/television-test-card-distant-memory-of-the-nightly-broadcast-shutdown/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1966",
+  "label": "The Philips circle, by one account",
+  "detail": "A Danish history dates Finn Hendil's work on the Philips pattern to this year. Others name Erik Helmer Nielsen and 1968.",
+  "source_url": "https://slks.dk/fileadmin/user_upload/dokumenter/medier/Tv/Generelt/Fjernsynets_historie_Erling_Madsen_BFE.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1970-10-19",
+  "label": "Norway launches the PM5544",
+  "detail": "The telecom administration puts the Philips pattern on air in color.",
+  "source_url": "https://www.eace.no/TV/Time.html",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1971",
+  "label": "UEIT on air",
+  "detail": "The revised Soviet color chart begins transmission.",
+  "source_url": "https://www.techinsider.ru/technologies/1687093-kartinka-so-zvukom-chto-oznachala-tablica-kotoruyu-ranshe-pokazyvali-na-tv-vo-vremya-profilaktiki/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1972-01-01",
+  "label": "RTÉ switches to Philips",
+  "detail": "Ireland adopts the PM5544 with its formal color service.",
+  "source_url": "https://rewind.thetvroom.com/39106/features/the-history-of-test-cards-on-irish-tv/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1988-12-14",
+  "label": "TVE cuts to its card",
+  "detail": "Spain's broadcaster puts up the carta de ajuste at midnight as a general strike begins.",
+  "source_url": "https://www.publico.es/actualidad/14-d-25-anos-huelga.html",
+  "era": "1970-1999"
+ },
+ {
+  "date": "2002-01-06",
+  "label": "Last French card",
+  "detail": "The final test card is seen on France 3, by one French account.",
+  "source_url": "https://www.vivelapub.fr/retrospective-la-mire-tv/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2009-12-01",
+  "label": "Norway ends analog",
+  "detail": "The last transmitters, in Troms and Finnmark, are switched off.",
+  "source_url": "https://ntv.no/english/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2011-07-24",
+  "label": "Japan ends analog",
+  "detail": "A blue notice screen from noon, with the signal due off at midnight, in all but three prefectures.",
+  "source_url": "https://www.phileweb.com/news/d-av/201107/24/28900.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2015-06-11",
+  "label": "ERT returns",
+  "detail": "Greece's broadcaster comes back at 6 a.m. with white letters on blue and the anthem.",
+  "source_url": "https://www.rtbf.be/article/apres-2-ans-d-arret-la-radio-tele-publique-ert-emet-a-nouveau-en-grece-9003684",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-05",
+  "label": "HDR bars revised",
+  "detail": "The ITU publishes the third revision of its HDR color bar standard.",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2111-3-202505-I!!PDF-E.pdf",
+  "era": "2000-now"
+ }
+]

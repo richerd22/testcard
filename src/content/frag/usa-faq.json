@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Who drew the Indian-head test pattern?",
+  "a": "An artist known only as Brooks, who finished it for RCA on August 23, 1938. A six-month search by the PBS series History Detectives did not find a full name.",
+  "section": "indianhead"
+ },
+ {
+  "q": "What do the numbers on the Indian-head card mean?",
+  "a": "The center wedges are marked 20, 30, 35 and 45, standing for 200, 300, 350 and 450 lines of resolution. You read the number nearest the point where the lines blur together.",
+  "section": "indianhead"
+ },
+ {
+  "q": "Where is the original Indian-head artwork?",
+  "a": "It was on display at the Texas Broadcast Museum in Kilgore in November 2021. An earlier owner, collector Chuck Pharis, said a worker rescued it from a dumpster at RCA's Harrison, New Jersey, plant in the 1970s.",
+  "section": "indianhead"
+ },
+ {
+  "q": "Was the Indian-head card a photograph or a camera shot?",
+  "a": "Neither. It was a drawing printed on a metal plate inside a tube called a monoscope, which produced the picture without a camera.",
+  "section": "indianhead"
+ },
+ {
+  "q": "When did the BBC stop playing the national anthem at night?",
+  "a": "In fall 1997, when BBC One stopped closing overnight. A motion in Parliament gives October 3 as the last playing, but a recording with the anthem is dated October 6.",
+  "section": "signoff"
+ },
+ {
+  "q": "Why was there no TV in Iceland on Thursdays?",
+  "a": "The government ran the only station and left Thursdays empty to get people out socializing. Thursday programs began in 1987.",
+  "section": "signoff"
+ },
+ {
+  "q": "What was the first 24-hour TV station in the United States?",
+  "a": "WDTV in Pittsburgh, now KDKA-TV, is credited with going around the clock in March 1952.",
+  "section": "signoff"
+ },
+ {
+  "q": "Do any TV stations still sign off?",
+  "a": "Yes. KUAC in Fairbanks, Alaska, began overnight sign-offs on September 8, 2025, to save money.",
+  "section": "signoff"
+ }
+]

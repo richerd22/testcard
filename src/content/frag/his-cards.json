@@ -1,0 +1,32 @@
+[
+ {
+  "name": "BBC tuning signal",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "c. 1937",
+  "system": "",
+  "shows": "",
+  "known_for": "Helping viewers adjust their controls before programs",
+  "source_url": "https://tvark.org/branding/bbc/bbc-tv/bbc-tv-1936"
+ },
+ {
+  "name": "NBC test pattern",
+  "broadcaster": "NBC",
+  "country": "United States",
+  "year": "1939",
+  "system": "441 lines",
+  "shows": "Resolution wedges and bull's-eye circles",
+  "known_for": "Printed in RCA's 1939 service manual as the pattern NBC would transmit at periodic intervals",
+  "source_url": "https://www.worldradiohistory.com/ARCHIVE-RCA/RCA-Review/RCA-Practical-Television.pdf"
+ },
+ {
+  "name": "First Swiss test card",
+  "broadcaster": "Swiss Television / PTT",
+  "country": "Switzerland",
+  "year": "1953",
+  "system": "",
+  "shows": "Swiss cross and the service's name in German and French",
+  "known_for": "Used until 1958",
+  "source_url": "https://blog.nationalmuseum.ch/en/2021/07/television-test-card-distant-memory-of-the-nightly-broadcast-shutdown/"
+ }
+]

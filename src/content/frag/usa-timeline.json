@@ -1,0 +1,93 @@
+[
+ {
+  "date": "1938-08-23",
+  "label": "The Indian-head drawing is finished",
+  "detail": "An artist known only as Brooks completes the portrait for RCA.",
+  "source_url": "https://www.tvtechnology.com/news/a-pattern-for-testing",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1939",
+  "label": "RCA introduces the pattern",
+  "detail": "The format appears in the TK-1 monoscope at Harrison, New Jersey; another account has it first on air in 1940.",
+  "source_url": "https://davidsarnoff.tcnj.edu/?p=1108",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1952-03",
+  "label": "A station stays on all night",
+  "detail": "WDTV in Pittsburgh is credited as the first US station to broadcast 24 hours a day.",
+  "source_url": "https://www.cbsnews.com/pittsburgh/news/kdka-tv-70th-anniversary/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1957-02-16",
+  "label": "Britain drops the 6 to 7 p.m. gap",
+  "detail": "Broadcasters may fill the weekday closed period; the cap of 50 hours a week stays.",
+  "source_url": "https://api.parliament.uk/historic-hansard/lords/1956/dec/13/television-broadcasting-hours",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1961-12-31",
+  "label": "Irish television opens with its closing film",
+  "detail": "The anthem film is the first thing Telefís Éireann shows, then closes each day until 1966.",
+  "source_url": "https://www.rte.ie/archives/2013/1231/495370-national-anthem-1961",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1968-01-31",
+  "label": "Turkish television's first night",
+  "detail": "TRT ends its first broadcast at 8:51 p.m. with the flag and national anthem.",
+  "source_url": "https://www.24saatgazetesi.com/31-ocak-1968",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1972-01-19",
+  "label": "Britain ends limits on TV hours",
+  "detail": "Christopher Chataway announces the change in the Commons.",
+  "source_url": "https://api.parliament.uk/historic-hansard/commons/1972/jan/19/television-and-radio-broadcasting-1",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1973-12-17",
+  "label": "British TV ordered off by 10:30 p.m.",
+  "detail": "The energy crisis brings early closedowns for the BBC and ITV, lifted on February 8, 1974.",
+  "source_url": "https://api.parliament.uk/historic-hansard/written-answers/1978/jan/19/conservation",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1984-06",
+  "label": "The FCC drops its commercial time limit",
+  "detail": "The end of the 16-minute hourly cap gives infomercials their start.",
+  "source_url": "https://csmonitor.com/1984/0702/070246.html",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1987",
+  "label": "Iceland gets Thursday television",
+  "detail": "The weekly TV-free day ends; the July break had ended in 1983.",
+  "source_url": "https://www.smithsonianmag.com/travel/illegal-in-iceland-180957521/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1994",
+  "label": "Goodnight Kiwi goes to bed for good",
+  "detail": "TVNZ moves to 24-hour broadcasting and retires the closing cartoon.",
+  "source_url": "https://www.nzherald.co.nz/entertainment/anna-murray-time-to-say-goodnight-kiwi-to-24-hour-telly/MF6532LLMLVKBQJ2AGRIYZIRC4",
+  "era": "1970-1999"
+ },
+ {
+  "date": "2021-11",
+  "label": "The Indian-head original on display",
+  "detail": "The Texas Broadcast Museum in Kilgore shows the 1938 drawing.",
+  "source_url": "https://www.kltv.com/2021/12/01/kilgores-texas-broadcast-museum-displays-piece-tv-history/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-09-08",
+  "label": "An Alaska station goes dark at night",
+  "detail": "KUAC in Fairbanks begins shutting its transmitters down overnight to save money.",
+  "source_url": "https://current.org/?p=8005415",
+  "era": "2000-now"
+ }
+]

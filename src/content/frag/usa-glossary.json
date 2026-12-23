@@ -1,0 +1,80 @@
+[
+ {
+  "term": "2F21",
+  "definition": "RCA's five-inch monoscope tube carrying the Indian-head pattern.",
+  "section": "indianhead",
+  "source_url": "https://radiomuseum.org/tubes/tube_2f21.html"
+ },
+ {
+  "term": "1699",
+  "definition": "RCA's custom-order monoscope tube, made with a single station's own pattern and call sign.",
+  "section": "indianhead",
+  "source_url": "https://earlytelevision.org/prewar_camera_tubes.html"
+ },
+ {
+  "term": "TK-1",
+  "definition": "RCA's monoscope unit, in which the Indian-head pattern was introduced in 1939.",
+  "section": "indianhead",
+  "source_url": "https://davidsarnoff.tcnj.edu/?p=1108"
+ },
+ {
+  "term": "Aspect ratio",
+  "definition": "Picture width compared with height, 4:3 on the Indian-head card, whose grid is 8 squares by 6.",
+  "section": "indianhead",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "term": "Ringing",
+  "definition": "Evenly spaced ghost lines after a sharp edge, caused by over-compensated circuits.",
+  "section": "indianhead",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "term": "Interlace",
+  "definition": "Drawing a picture in two interleaved sets of lines; faults show as jagged diagonals.",
+  "section": "indianhead",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "term": "Closedown",
+  "definition": "The British and Irish name for the end of a station's broadcasting day and the routine that marked it.",
+  "section": "signoff",
+  "source_url": "https://rewind.thetvroom.com/44146/channel-presentation/bbc-one-closedown-27th-april-1986/"
+ },
+ {
+  "term": "Sign-off",
+  "definition": "The American name for the end of the broadcast day, when a station must also identify itself.",
+  "section": "signoff",
+  "source_url": "https://codes.findlaw.com/cfr/title-47-telecommunication/cfr-sect-47-73-1201/"
+ },
+ {
+  "term": "High Flight",
+  "definition": "A 1941 poem by pilot John Gillespie Magee Jr., read over Air Force film that US stations used as a sign-off.",
+  "section": "signoff",
+  "source_url": "https://www.heraldnet.com/life/remember-when-tv-signed-off"
+ },
+ {
+  "term": "Dagsluiting",
+  "definition": "A Dutch closing talk by a Catholic or Protestant clergyman.",
+  "section": "signoff",
+  "source_url": "https://dbnl.org/tekst/luyk006stil01_01/luyk006stil01_01_0014.php"
+ },
+ {
+  "term": "Closed period",
+  "definition": "Hours when British television had to stay off the air, such as 6 to 7 p.m. on weekdays until February 1957.",
+  "section": "signoff",
+  "source_url": "https://api.parliament.uk/historic-hansard/lords/1956/dec/13/television-broadcasting-hours"
+ },
+ {
+  "term": "Infomercial",
+  "definition": "A program-length advertisement, often half an hour, sold into late-night time.",
+  "section": "signoff",
+  "source_url": "https://content.time.com/time/subscriber/article/0,33009,973191-1,00.html"
+ },
+ {
+  "term": "Station identification",
+  "definition": "The announcement US stations must make hourly and at the beginning and end of each period of operation.",
+  "section": "signoff",
+  "source_url": "https://codes.findlaw.com/cfr/title-47-telecommunication/cfr-sect-47-73-1201/"
+ }
+]

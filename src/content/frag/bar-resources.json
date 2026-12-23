@@ -1,0 +1,32 @@
+[
+ {
+  "title": "ITU-R BT.814-3: PLUGE",
+  "url": "https://itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.814-3-201712-I!!PDF-E.pdf",
+  "why": "The black-level signal explained with exact code values and a step-by-step method."
+ },
+ {
+  "title": "ITU-R BT.2575-0: Television reference test patterns",
+  "url": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2575-2026-PDF-E.pdf",
+  "why": "The October 2026 survey of current patterns, from grids to lip-sync checks."
+ },
+ {
+  "title": "NAB Engineering Proceedings 1977",
+  "url": "https://worldradiohistory.com/Archive-NAB-Publications/Engineering-Proceedings/NAB-Proceedings-1977.pdf",
+  "why": "Goldberg's two-page paper on the alignment bars, pages 84-85."
+ },
+ {
+  "title": "Charles Poynton: Brightness and contrast",
+  "url": "https://poynton.ca/notes/brightness_and_contrast",
+  "why": "Why the two best-known picture controls have the wrong names."
+ },
+ {
+  "title": "Spears & Munsil Ultra HD Benchmark Guidebook",
+  "url": "https://cdn.shopify.com/s/files/1/1262/8415/files/SMUltraHDBenchmarkGuidebook.pdf",
+  "why": "A plain walk through SDR and HDR setup at home."
+ },
+ {
+  "title": "EBU Tech 3325 test patterns",
+  "url": "https://knowledgehub.ebu.ch/publications/tech3325-testpatterns",
+  "why": "PLUGE and monitor patterns to download from the EBU."
+ }
+]

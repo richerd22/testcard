@@ -1,0 +1,47 @@
+[
+ {
+  "q": "Who is the girl on the BBC test card?",
+  "a": "Carole Hersee, who was eight. Her father, BBC engineer George Hersee, designed Test Card F.",
+  "section": "bbc"
+ },
+ {
+  "q": "What is the clown on the test card called?",
+  "a": "Bubbles. Carole Hersee says he came as a kit and she made him.",
+  "section": "bbc"
+ },
+ {
+  "q": "When was Test Card F first shown?",
+  "a": "On July 2, 1967, as the BBC prepared for color television.",
+  "section": "bbc"
+ },
+ {
+  "q": "Why are they playing noughts and crosses?",
+  "a": "The chalk X marks the center of the picture and shows whether the red, green and blue images line up.",
+  "section": "bbc"
+ },
+ {
+  "q": "Was Bubbles the clown really green?",
+  "a": "By one account he began light blue, was given a green wrap, and was then retouched to a brighter green.",
+  "section": "bbc"
+ },
+ {
+  "q": "When did the BBC stop showing the test card?",
+  "a": "In stages. BBC One's daytime showings were cut hard in January 1983, and by May 1983 Ceefax pages routinely filled the gaps, leaving brief early-morning slots.",
+  "section": "bbc"
+ },
+ {
+  "q": "Why did the BBC play music over the test card?",
+  "a": "Engineers needed a sound signal to go with the picture. Music took turns with a steady tone.",
+  "section": "music"
+ },
+ {
+  "q": "Why was test card music recorded abroad?",
+  "a": "British needletime rules limited how many hours of records the BBC could play, so its compilers used foreign recordings.",
+  "section": "music"
+ },
+ {
+  "q": "Can you buy test card music?",
+  "a": "Yes. Chandos issued two CDs in 1996 and 1997, and Apollo Sound has a series called Test Card Music.",
+  "section": "music"
+ }
+]

@@ -1,0 +1,16 @@
+{"title":"The Test Card: what TV showed when nothing was on - Test Card F, the Indian-head card, color bars, sign-offs and the music",
+"description":"An independent, cited field guide to TV test cards and sign-offs: the first test images, the BBC girl and clown, the Indian-head card, SMPTE color bars, the Philips PM5544 and the cards of the world, the music that played over them, how stations closed for the night, and how to set up a screen with a test pattern today.",
+"paths":[
+{"who":"Stayed up too late","title":"The closedown","blurb":"The anthem, the clock, the tone and the music that filled the gap.","slugs":["signoff","music","bbc"]},
+{"who":"Works in video","title":"The line-up","blurb":"Bars, PLUGE and levels, and how to set a screen by them.","slugs":["bars","setup","now"]},
+{"who":"Collects old broadcast gear","title":"The hardware","blurb":"Monoscopes, slides and the generators that replaced them.","slugs":["history","indianhead","world"]},
+{"who":"Just wants to know about the girl","title":"The picture","blurb":"Who she is, why a clown, and what the whole thing was for.","slugs":["bbc","basics","world"]}],
+"faq":[
+{"q":"What is a test card on TV?","a":"A still picture with known shapes and tones, sent out so engineers, dealers and viewers could see what the camera, the transmitter or the set was doing wrong. Americans usually call it a test pattern."},
+{"q":"Who is the girl on the BBC test card?","a":"Carole Hersee. Her father, the BBC engineer George Hersee, designed Test Card F, first broadcast on July 2, 1967. The clown is called Bubbles."},
+{"q":"What is the Indian-head test pattern?","a":"A black-and-white pattern RCA commissioned in 1938 from an artist known only as Brooks. It was built into a camera tube, so a station could send it for hours without a camera."},
+{"q":"What are color bars for?","a":"They are blocks of known color in a fixed order, used to check that a camera, a recording, a circuit or a screen is reproducing color at the right level."},
+{"q":"What was the test card with the big circle?","a":"Often the Philips PM5544, an electronic pattern used from the 1970s by stations from Iceland to China, each with its own name dropped into the circle."},
+{"q":"Why did TV stations play the national anthem at night?","a":"To close the day's programs. American television took the custom from radio, and stations in many other countries closed the same way until overnight programming ended it."},
+{"q":"When did the BBC stop playing the national anthem at closedown?","a":"In the fall of 1997, when BBC One stopped closing and began carrying BBC News 24 overnight."},
+{"q":"Do TV test patterns still exist?","a":"Yes. Control rooms, LED walls and HDR standards use them, and Netflix has a set anyone can find by searching for its test patterns."}]}

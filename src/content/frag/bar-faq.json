@@ -1,0 +1,37 @@
+[
+ {
+  "q": "Why are color bars in that order?",
+  "a": "They run from brightest to darkest: white, yellow, cyan, green, magenta, red, blue. Blue is present in every other bar, which helps when setting color through a blue filter.",
+  "section": "bars"
+ },
+ {
+  "q": "Who invented color bars?",
+  "a": "Norbert D. Larky and David D. Holmes of RCA hold the first patent on a color test pattern generator, filed in 1951 and granted in 1956. CBS described the monitor-alignment version in 1977, and SMPTE published it as a proposal in 1978.",
+  "section": "bars"
+ },
+ {
+  "q": "What does PLUGE stand for?",
+  "a": "The ITU derives it from Picture Line Up Generating Equipment. It is the set of near-black stripes used to set black level.",
+  "section": "bars"
+ },
+ {
+  "q": "What is the beep that plays with color bars?",
+  "a": "It is a line-up tone, usually a 1 kHz sine wave at a known level. SMPTE practice puts it at -20 dBFS and EBU practice at -18 dBFS.",
+  "section": "bars"
+ },
+ {
+  "q": "How do I set the brightness on my TV?",
+  "a": "Use a PLUGE pattern in a dim room. Lower brightness until the stripe below black disappears while the one just above black stays visible.",
+  "section": "setup"
+ },
+ {
+  "q": "Do I need a blue filter to calibrate a new TV?",
+  "a": "Usually not. Spears & Munsil advise against changing color and tint on any UHD TV; the filter method is mainly for older sets.",
+  "section": "setup"
+ },
+ {
+  "q": "Will a test pattern burn in my OLED TV?",
+  "a": "A short setup session is unlikely to. Burn-in typically takes months or years of the same static image, though LG advises against leaving static pictures up for long periods.",
+  "section": "setup"
+ }
+]

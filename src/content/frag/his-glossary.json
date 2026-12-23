@@ -1,0 +1,98 @@
+[
+ {
+  "term": "Test card",
+  "definition": "A still picture with known shapes and tones, sent through a television system to show what the system does to it.",
+  "section": "basics",
+  "source_url": "https://archive.bvws.org.uk/thevalvepage/tvyears/articals/testcard_c/testcard_c.htm"
+ },
+ {
+  "term": "Tuning signal",
+  "definition": "A simple image shown before programs so viewers could set their controls.",
+  "section": "basics",
+  "source_url": "https://rewind.thetvroom.com/38764/features/the-history-of-the-bbc-trade-test-transmission-part-1-4/"
+ },
+ {
+  "term": "Castellations",
+  "definition": "The alternating black and white blocks around the edge of a card, used to check picture size and sync separation.",
+  "section": "basics",
+  "source_url": "https://archive.bvws.org.uk/thevalvepage/tvyears/articals/testcard_c/testcard_c.htm"
+ },
+ {
+  "term": "Frequency grating",
+  "definition": "A block of evenly spaced stripes that corresponds to one video frequency, such as 2.5 MHz, used to check fine detail.",
+  "section": "basics",
+  "source_url": "https://archive.bvws.org.uk/thevalvepage/tvyears/articals/testcard_c/testcard_c.htm"
+ },
+ {
+  "term": "Resolution wedge",
+  "definition": "Converging lines with numbers alongside; the point where they blend gives the resolution in lines.",
+  "section": "basics",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "term": "Gray scale",
+  "definition": "A row of steps from white to black used to set brightness and contrast.",
+  "section": "basics",
+  "source_url": "https://archive.bvws.org.uk/thevalvepage/tvyears/articals/testcard_c/testcard_c.htm"
+ },
+ {
+  "term": "Linearity",
+  "definition": "How evenly a scan moves across the screen. Poor linearity turns circles into eggs.",
+  "section": "basics",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "term": "Letterbox",
+  "definition": "A black bar on white, used to show poor low-frequency response as a sideways smear.",
+  "section": "basics",
+  "source_url": "https://archive.bvws.org.uk/thevalvepage/tvyears/articals/testcard_c/testcard_c.htm"
+ },
+ {
+  "term": "Ghost",
+  "definition": "A faint second copy of the picture, displaced to one side, caused by a reflected signal.",
+  "section": "basics",
+  "source_url": "https://www.worldradiohistory.com/ARCHIVE-RCA/RCA-Review/RCA-Practical-Television.pdf"
+ },
+ {
+  "term": "Opacity",
+  "definition": "An early BBC name for a test card drawn on card and shown to a camera.",
+  "section": "basics",
+  "source_url": "https://rewind.thetvroom.com/38764/features/the-history-of-the-bbc-trade-test-transmission-part-1-4/"
+ },
+ {
+  "term": "Burn-in",
+  "definition": "A lasting trace left in a camera tube or screen by an image held still too long.",
+  "section": "basics",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8355525/cathodeon-monicon-tube-with-test-card-c-bbc-version-cathode-ray-tube"
+ },
+ {
+  "term": "Monoscope",
+  "definition": "A tube with one picture printed on a metal plate inside it, scanned by an electron beam to make a video signal.",
+  "section": "history",
+  "source_url": "https://www.worldradiohistory.com/ARCHIVE-RCA/RCA-Review/RCA-Review-1938-Apr.pdf"
+ },
+ {
+  "term": "Secondary emission",
+  "definition": "Electrons knocked out of a surface by an electron beam. Aluminum oxide and carbon give off different amounts, which is how a monoscope makes a picture.",
+  "section": "history",
+  "source_url": "https://www.worldradiohistory.com/ARCHIVE-RCA/RCA-Review/RCA-Review-1938-Apr.pdf"
+ },
+ {
+  "term": "Phasmajector",
+  "definition": "DuMont's name for its fixed-picture tube, from Greek for image emitter.",
+  "section": "history",
+  "source_url": "https://www.rfcafe.com/references/radio-craft/du-mont-television-system-radio-craft-april-1938.htm"
+ },
+ {
+  "term": "Flying-spot scanner",
+  "definition": "A device that sweeps a spot of light from a cathode-ray tube over a slide and reads the result with a phototube.",
+  "section": "history",
+  "source_url": "https://core.ac.uk/download/36707752.pdf"
+ },
+ {
+  "term": "RMA chart",
+  "definition": "A resolution chart designed by the American Radio Manufacturers Association to standardize resolution measurement. One version is dated 1946.",
+  "section": "history",
+  "source_url": "https://core.ac.uk/download/36707752.pdf"
+ }
+]

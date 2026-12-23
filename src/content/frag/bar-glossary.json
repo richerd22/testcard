@@ -1,0 +1,110 @@
+[
+ {
+  "term": "PLUGE",
+  "definition": "A black-level test signal with stripes just below and just above black. The ITU derives the name from Picture Line Up Generating Equipment.",
+  "section": "bars",
+  "source_url": "https://itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.814-3-201712-I!!PDF-E.pdf"
+ },
+ {
+  "term": "IRE",
+  "definition": "A video level scale on which 100 is full white. Black sat at 7.5 in North American analog video.",
+  "section": "bars",
+  "source_url": "https://www.tvtechnology.com/miscellaneous/transition-to-digital-inside-color-bars"
+ },
+ {
+  "term": "Luminance",
+  "definition": "The brightness part of a video signal, mixed mostly from green, then red, then blue.",
+  "section": "bars",
+  "source_url": "https://www.tvtechnology.com/miscellaneous/transition-to-digital-the-color-bars-puzzle"
+ },
+ {
+  "term": "Waveform monitor",
+  "definition": "A scope that plots video brightness, turning color bars into a staircase.",
+  "section": "bars",
+  "source_url": "https://tedium.co/2020/06/23/television-test-patterns-history"
+ },
+ {
+  "term": "Vectorscope",
+  "definition": "A scope that plots color only: distance from the center is saturation, angle is hue.",
+  "section": "bars",
+  "source_url": "https://www.tvtechnology.com/news/video-waveform-analysis-made-easy"
+ },
+ {
+  "term": "-I and +Q",
+  "definition": "Dark blue and purple patches taken from the two color axes of NTSC.",
+  "section": "bars",
+  "source_url": "https://www.tvtechnology.com/miscellaneous/transition-to-digital-inside-color-bars"
+ },
+ {
+  "term": "75% bars",
+  "definition": "Bars whose colors are driven to 75 percent of full level, which kept analog transmitters from overloading.",
+  "section": "bars",
+  "source_url": "https://www.tvtechnology.com/miscellaneous/transition-to-digital-inside-color-bars"
+ },
+ {
+  "term": "Line-up tone",
+  "definition": "A steady sine wave at a known level, used to match audio meters between machines.",
+  "section": "bars",
+  "source_url": "https://www.soundonsound.com/techniques/sos-audio-test-files"
+ },
+ {
+  "term": "dBFS",
+  "definition": "Decibels relative to full scale, the highest value a digital audio system can hold. Line-up tones sit at -20 or -18.",
+  "section": "bars",
+  "source_url": "https://www.soundonsound.com/techniques/sos-audio-test-files"
+ },
+ {
+  "term": "HLG",
+  "definition": "Hybrid Log-Gamma, one of the two HDR systems covered by the ITU's HDR color bars.",
+  "section": "bars",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2111-3-202505-I!!PDF-E.pdf"
+ },
+ {
+  "term": "PQ",
+  "definition": "The other HDR system in the ITU's bars; its 58 percent bars match 75 percent HLG at the 1,000 cd/m2 reference.",
+  "section": "bars",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2111-3-202505-I!!PDF-E.pdf"
+ },
+ {
+  "term": "D65",
+  "definition": "The reference white used for HD viewing, at x 0.3127, y 0.3290.",
+  "section": "setup",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2035-0-201307-I!!PDF-E.pdf"
+ },
+ {
+  "term": "Overscan",
+  "definition": "Cropping the edges of the picture and enlarging the rest to fill the screen.",
+  "section": "setup",
+  "source_url": "https://www.engadget.com/2010-05-27-hd-101-overscan-and-why-all-tvs-do-it.html"
+ },
+ {
+  "term": "Video range",
+  "definition": "8-bit video coding with black at 16 and white at 235, as opposed to 0 and 255 on most computers.",
+  "section": "setup",
+  "source_url": "https://www.portrait.com/resource-center/understanding-video-range-vs-full-range-levels/"
+ },
+ {
+  "term": "Blue-only",
+  "definition": "Viewing a screen with red and green switched off or filtered out, to set color and tint.",
+  "section": "setup",
+  "source_url": "https://www.svconline.com/?p=92499"
+ },
+ {
+  "term": "Gray card",
+  "definition": "A neutral card with 18 percent reflectance, used for exposure and color balance.",
+  "section": "setup",
+  "source_url": "https://www.kodak.com/en/motion/page/gray-card/"
+ },
+ {
+  "term": "Siemens star",
+  "definition": "A star pattern that gets finer toward the center, used to measure how much fine detail a camera or lens keeps.",
+  "section": "setup",
+  "source_url": "https://docs.imatest.com/docs/starchart"
+ },
+ {
+  "term": "Keystone correction",
+  "definition": "Digital reshaping of a projected trapezoid into a rectangle, by scaling the picture unevenly.",
+  "section": "setup",
+  "source_url": "https://www.projectorcentral.com/Avoid-the-Zoid.htm"
+ }
+]

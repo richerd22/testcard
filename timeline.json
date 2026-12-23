@@ -1,0 +1,415 @@
+[
+ {
+  "date": "1926-12",
+  "label": "Takayanagi shows a character",
+  "detail": "Kenjiro Takayanagi displays the character イ on a cathode-ray tube. Accounts give December 25 or 26.",
+  "source_url": "https://www.nippon.com/en/japan-topics/b07235/",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1927-09-07",
+  "label": "Farnsworth sends a line",
+  "detail": "Philo Farnsworth's team in San Francisco transmits a black line on a slide.",
+  "source_url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1928",
+  "label": "Felix on the turntable",
+  "detail": "RCA scans a 13-inch papier-mache Felix the Cat on a record-player turntable in New York.",
+  "source_url": "https://earlytelevision.org/rca_field_trls.html",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1932",
+  "label": "A scanner for tuning signals",
+  "detail": "The BBC's 30-line studio at Broadcasting House has a scanner for titles and tuning signals drawn on small cards.",
+  "source_url": "https://www3.eng.cam.ac.uk/~hemh1/logiebaird/The%20London%20Television%20Service.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1936-08-26",
+  "label": "Music over a tuning image",
+  "detail": "Dealers get about 15 minutes to tune in before the RadiOlympia demonstration, with Duke Ellington playing.",
+  "source_url": "https://www.worldradiohistory.com/UK/UK-Books/Here's-Looking-at-You-British-Television-Norman-1984.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1938-04",
+  "label": "The monoscope in print",
+  "detail": "C. E. Burnett describes the RCA monoscope in RCA Review.",
+  "source_url": "https://www.worldradiohistory.com/ARCHIVE-RCA/RCA-Review/RCA-Review-1938-Apr.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1938-08-23",
+  "label": "The Indian-head drawing is finished",
+  "detail": "An artist known only as Brooks completes the portrait for RCA.",
+  "source_url": "https://www.tvtechnology.com/news/a-pattern-for-testing",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1939",
+  "label": "RCA introduces the pattern",
+  "detail": "The format appears in the TK-1 monoscope at Harrison, New Jersey; another account has it first on air in 1940.",
+  "source_url": "https://davidsarnoff.tcnj.edu/?p=1108",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1939-09-01",
+  "label": "Tuning signals, then war",
+  "detail": "The BBC runs about 20 minutes of tuning signals and closes at 12:35 p.m.",
+  "source_url": "https://www.illuminationsmedia.co.uk/?p=56028",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1947-03-19",
+  "label": "Parliament hears the retailers",
+  "detail": "MPs ask for daytime transmissions. An extra hour, 1 to 2 p.m., has already started.",
+  "source_url": "https://api.parliament.uk/historic-hansard/commons/1947/mar/19/television-transmissions",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1948-01",
+  "label": "Test Card C goes on air",
+  "detail": "Designed in 1947, it first appeared in a 5:4 shape and lasted until the end of black and white.",
+  "era": "1930-1969",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "date": "1949",
+  "label": "First Soviet charts",
+  "detail": "The USSR's first test tables appear, in the black-and-white era.",
+  "source_url": "https://www.techinsider.ru/technologies/1687093-kartinka-so-zvukom-chto-oznachala-tablica-kotoruyu-ranshe-pokazyvali-na-tv-vo-vremya-profilaktiki/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1951-04-27",
+  "label": "RCA engineers file the color bar patent",
+  "detail": "Norbert D. Larky and David D. Holmes apply for a color test pattern generator.",
+  "source_url": "https://patents.google.com/patent/US2742525",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1952-03",
+  "label": "A station stays on all night",
+  "detail": "WDTV in Pittsburgh is credited as the first US station to broadcast 24 hours a day.",
+  "source_url": "https://www.cbsnews.com/pittsburgh/news/kdka-tv-70th-anniversary/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1953",
+  "label": "France's horse",
+  "detail": "RTF puts one of the Marly horses on its test card, by one French account.",
+  "source_url": "https://www.vivelapub.fr/retrospective-la-mire-tv/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1953-12-17",
+  "label": "The FCC adopts NTSC color",
+  "detail": "Regular color service follows on January 23, 1954.",
+  "source_url": "https://pub.smpte.org/doc/eg27/20041108-pub/eg0027-2004_stable2010.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1955-09",
+  "label": "BBC test card music moves to tape",
+  "detail": "Nine reels replaced the live playing of 78s.",
+  "era": "1930-1969",
+  "source_url": "https://testcardcircle.org.uk/PASREEL.HTML"
+ },
+ {
+  "date": "1956-04-17",
+  "label": "Color bar patent granted",
+  "detail": "US patent 2,742,525 is issued to Larky and Holmes, assigned to RCA.",
+  "source_url": "https://patents.google.com/patent/US2742525",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1957-02-16",
+  "label": "Britain drops the 6 to 7 p.m. gap",
+  "detail": "Broadcasters may fill the weekday closed period; the cap of 50 hours a week stays.",
+  "source_url": "https://api.parliament.uk/historic-hansard/lords/1956/dec/13/television-broadcasting-hours",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1957-06-17",
+  "label": "First ITA test card music schedule",
+  "detail": "Fourteen commercial LPs ran on a two-week rotation.",
+  "era": "1930-1969",
+  "source_url": "https://testcardcircle.org.uk/ITVDISCO5.HTML"
+ },
+ {
+  "date": "1958",
+  "label": "A Swiss card drops a word",
+  "detail": "The PTT's new double-circle card leaves off \"Television\" as redundant.",
+  "source_url": "https://blog.nationalmuseum.ch/en/2021/07/television-test-card-distant-memory-of-the-nightly-broadcast-shutdown/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1959-05",
+  "label": "Tektronix introduces the 526 vectorscope",
+  "detail": "It sold for $1,800 in the 1959 catalog.",
+  "source_url": "https://w140.com/tekwiki/wiki/526",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1961-12-31",
+  "label": "Irish television opens with its closing film",
+  "detail": "The anthem film is the first thing Telefís Éireann shows, then closes each day until 1966.",
+  "source_url": "https://www.rte.ie/archives/2013/1231/495370-national-anthem-1961",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1964-04-20",
+  "label": "Test Card E opens BBC2",
+  "detail": "The 625-line card with soft-edged gratings was withdrawn after a very short time.",
+  "era": "1930-1969",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "date": "1966",
+  "label": "The Philips circle, by one account",
+  "detail": "A Danish history dates Finn Hendil's work on the Philips pattern to this year. Others name Erik Helmer Nielsen and 1968.",
+  "source_url": "https://slks.dk/fileadmin/user_upload/dokumenter/medier/Tv/Generelt/Fjernsynets_historie_Erling_Madsen_BFE.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1967-07-02",
+  "label": "Test Card F is first broadcast",
+  "detail": "George Hersee's color card showed his daughter Carole and a toy clown.",
+  "era": "1930-1969",
+  "source_url": "https://www.techradar.com/news/television/bbc-test-card-makes-a-digital-comeback-498176"
+ },
+ {
+  "date": "1967-09",
+  "label": "PLUGE method published in the SMPTE journal",
+  "detail": "S. F. Quinn and C. A. Siocos describe how to adjust studio picture monitors with it.",
+  "source_url": "https://journal.smpte.org/periodicals/Journal%20of%20the%20SMPTE/76/9/18/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1968-01-31",
+  "label": "Turkish television's first night",
+  "detail": "TRT ends its first broadcast at 8:51 p.m. with the flag and national anthem.",
+  "source_url": "https://www.24saatgazetesi.com/31-ocak-1968",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1970-10-19",
+  "label": "Norway launches the PM5544",
+  "detail": "The telecom administration puts the Philips pattern on air in color.",
+  "source_url": "https://www.eace.no/TV/Time.html",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1971",
+  "label": "UEIT on air",
+  "detail": "The revised Soviet color chart begins transmission.",
+  "source_url": "https://www.techinsider.ru/technologies/1687093-kartinka-so-zvukom-chto-oznachala-tablica-kotoruyu-ranshe-pokazyvali-na-tv-vo-vremya-profilaktiki/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1972-01-01",
+  "label": "RTÉ switches to Philips",
+  "detail": "Ireland adopts the PM5544 with its formal color service.",
+  "source_url": "https://rewind.thetvroom.com/39106/features/the-history-of-test-cards-on-irish-tv/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1972-01-19",
+  "label": "Britain ends limits on TV hours",
+  "detail": "Christopher Chataway announces the change in the Commons.",
+  "source_url": "https://api.parliament.uk/historic-hansard/commons/1972/jan/19/television-and-radio-broadcasting-1",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1972-05-29",
+  "label": "BBC2 test card tapes double in length",
+  "detail": "Tape speed was halved to 7.5 inches per second. BBC1 followed on August 4.",
+  "era": "1970-1999",
+  "source_url": "https://www.bvws.org.uk/405alive/info/testcard.html"
+ },
+ {
+  "date": "1973-08-24",
+  "label": "Last trade test color film",
+  "detail": "Giuseppina was shown at 2:33 p.m.",
+  "era": "1970-1999",
+  "source_url": "https://testcardcircle.org.uk/ttcf.html"
+ },
+ {
+  "date": "1973-12-17",
+  "label": "British TV ordered off by 10:30 p.m.",
+  "detail": "The energy crisis brings early closedowns for the BBC and ITV, lifted on February 8, 1974.",
+  "source_url": "https://api.parliament.uk/historic-hansard/written-answers/1978/jan/19/conservation",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1977",
+  "label": "CBS describes a monitor alignment bar signal",
+  "detail": "A. A. Goldberg's paper appears in the NAB engineering proceedings.",
+  "source_url": "https://worldradiohistory.com/Archive-NAB-Publications/Engineering-Proceedings/NAB-Proceedings-1977.pdf",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1978-02",
+  "label": "SMPTE publishes the alignment bars as a proposal",
+  "detail": "The SMPTE Journal prints the proposed recommendation.",
+  "source_url": "https://journal.smpte.org/periodicals/SMPTE%20Journal/87/2/14/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1979-09",
+  "label": "IBA publishes its ETP1 leaflet",
+  "detail": "The electronic pattern came with a move from 14 control centers to four.",
+  "era": "1970-1999",
+  "source_url": "https://www.sub-tv.co.uk/etp1"
+ },
+ {
+  "date": "1983-01",
+  "label": "BBC One cuts back the daytime test card",
+  "detail": "By May, Ceefax pages were routinely filling the gaps on both channels.",
+  "era": "1970-1999",
+  "source_url": "https://rewind.thetvroom.com/38912/features/the-bbc-test-card-and-in-vision-teletext/"
+ },
+ {
+  "date": "1984-05",
+  "label": "Electronic Test Card F airs",
+  "detail": "Plans for it had been announced in autumn 1982.",
+  "era": "1970-1999",
+  "source_url": "https://rewind.thetvroom.com/articles/38771/"
+ },
+ {
+  "date": "1984-06",
+  "label": "The FCC drops its commercial time limit",
+  "detail": "The end of the 16-minute hourly cap gives infomercials their start.",
+  "source_url": "https://csmonitor.com/1984/0702/070246.html",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1987",
+  "label": "Iceland gets Thursday television",
+  "detail": "The weekly TV-free day ends; the July break had ended in 1983.",
+  "source_url": "https://www.smithsonianmag.com/travel/illegal-in-iceland-180957521/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1988-12-14",
+  "label": "TVE cuts to its card",
+  "detail": "Spain's broadcaster puts up the carta de ajuste at midnight as a general strike begins.",
+  "source_url": "https://www.publico.es/actualidad/14-d-25-anos-huelga.html",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1990-03-28",
+  "label": "SMPTE approves EG 1-1990",
+  "detail": "The alignment bars become an engineering guideline, a revision of ECR 1-1978.",
+  "source_url": "https://pub.smpte.org/doc/eg1/19900328-pub/eg0001-1990_stable2004.pdf",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1994",
+  "label": "Goodnight Kiwi goes to bed for good",
+  "detail": "TVNZ moves to 24-hour broadcasting and retires the closing cartoon.",
+  "source_url": "https://www.nzherald.co.nz/entertainment/anna-murray-time-to-say-goodnight-kiwi-to-24-hour-telly/MF6532LLMLVKBQJ2AGRIYZIRC4",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1999-11-20",
+  "label": "Test Card J debuts",
+  "detail": "A revised F, with a widescreen partner called W.",
+  "era": "1970-1999",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "date": "2000-12-14",
+  "label": "Japan standardizes HD color bars",
+  "detail": "ARIB enacts STD-B28, Multiformat Color Bar.",
+  "source_url": "https://arib.or.jp/english/std_tr/broadcasting/desc/std-b28.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2002-01-06",
+  "label": "Last French card",
+  "detail": "The final test card is seen on France 3, by one French account.",
+  "source_url": "https://www.vivelapub.fr/retrospective-la-mire-tv/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2002-06-19",
+  "label": "SMPTE approves RP 219",
+  "detail": "HD bars that convert down to familiar SD bars.",
+  "source_url": "https://pub.smpte.org/pub/rp219/Rp219-2002.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2002-10-02",
+  "label": "CBS receives a Technical Emmy for the alignment bars",
+  "detail": "The award was presented in New York.",
+  "source_url": "https://tvtechnology.com/news/2002-technical-emmys-awarded",
+  "era": "2000-now"
+ },
+ {
+  "date": "2005",
+  "label": "A common digital pattern",
+  "detail": "The ITU approves BT.1729, a reference pattern for SD and HD.",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1729-0-200504-I!!PDF-E.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2009-12-01",
+  "label": "Norway ends analog",
+  "detail": "The last transmitters, in Troms and Finnmark, are switched off.",
+  "source_url": "https://ntv.no/english/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2011-07-24",
+  "label": "Japan ends analog",
+  "detail": "A blue notice screen from noon, with the signal due off at midnight, in all but three prefectures.",
+  "source_url": "https://www.phileweb.com/news/d-av/201107/24/28900.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2012-10-22",
+  "label": "Final Pages from Ceefax",
+  "detail": "The last piece of music ended just before 6 a.m.",
+  "era": "2000-now",
+  "source_url": "https://testcardcircle.org.uk/CEEFAX.HTML"
+ },
+ {
+  "date": "2015-06-11",
+  "label": "ERT returns",
+  "detail": "Greece's broadcaster comes back at 6 a.m. with white letters on blue and the anthem.",
+  "source_url": "https://www.rtbf.be/article/apres-2-ans-d-arret-la-radio-tele-publique-ert-emet-a-nouveau-en-grece-9003684",
+  "era": "2000-now"
+ },
+ {
+  "date": "2021-11",
+  "label": "The Indian-head original on display",
+  "detail": "The Texas Broadcast Museum in Kilgore shows the 1938 drawing.",
+  "source_url": "https://www.kltv.com/2021/12/01/kilgores-texas-broadcast-museum-displays-piece-tv-history/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-05",
+  "label": "HDR bars revised",
+  "detail": "The ITU publishes the third revision of its HDR color bar standard.",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2111-3-202505-I!!PDF-E.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-09-08",
+  "label": "An Alaska station goes dark at night",
+  "detail": "KUAC in Fairbanks begins shutting its transmitters down overnight to save money.",
+  "source_url": "https://current.org/?p=8005415",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-10",
+  "label": "ITU publishes a report on television reference test patterns",
+  "detail": "Report BT.2575-0 describes patterns for system checks and daily use, including 4K and 8K HDR.",
+  "source_url": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2575-2026-PDF-E.pdf",
+  "era": "2000-now"
+ }
+]

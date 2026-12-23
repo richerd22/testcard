@@ -1,0 +1,58 @@
+# The Test Card: what TV showed when nothing was on - Test Card F, the Indian-head card, color bars, sign-offs and the music
+
+> An independent, cited field guide to TV test cards and sign-offs: the first test images, the BBC girl and clown, the Indian-head card, SMPTE color bars, the Philips PM5544 and the cards of the world, the music that played over them, how stations closed for the night, and how to set up a screen with a test pattern today.
+
+Independent cited field guide, 21,911 words, 342 sources, updated December 2026. Independent. Not affiliated with any broadcaster, manufacturer or standards body. General information, not legal advice.
+
+## Sections
+- [What a test card is for](https://testcard.cold.fyi/basics/): A test card is a still picture with known contents, so anything wrong with it on your screen was put there by the camera, the transmitter, the path through the air or the set. Engineers used it to check the chain, and dealers and installers used it to [set up televisions](/setup/). Broadcasters sent it out during the day because a shop with nothing on its screens had trouble selling any.
+- [The first pictures of nothing](https://testcard.cold.fyi/history/): Television had test objects before it had programs: a dummy's head, a single line, one Japanese character, a cartoon cat. Simple tuning images followed in the 1930s, and 1938 brought tubes with the picture sealed inside. The full broadcast test card became a daily fixture in the late 1940s, when thousands of new sets needed adjusting.
+- [The girl, the clown and the BBC](https://testcard.cold.fyi/bbc/): The BBC lettered its test cards, starting with a plain engineering pattern in the late 1940s and reaching color with Test Card F in 1967. F put an eight-year-old girl, a chalk game of noughts and crosses and a toy clown in the center, because color sets needed skin to be judged against and a child's looks would not date the way an adult's would. Daytime showings were cut hard in January 1983 and Ceefax pages took over the gaps, but the card still turns up now and then, sometimes on purpose.
+- [The Indian-head card](https://testcard.cold.fyi/indianhead/): RCA commissioned the drawing in 1938 from an artist known only as Brooks, then built it into a camera tube that could send the picture all day without a camera or a card. The circles, wedges and bars around the head let an engineer or a repairman check a screen in minutes. Stations in the United States and Canada used it until color bars took over, and by November 2021 the original art was on display in a museum in Kilgore, Texas.
+- [Color bars](https://testcard.cold.fyi/bars/): Color bars are seven stripes of known color, sent so that anyone downstream can see what the chain did to them. They run from brightest to darkest, with blue switched on in every other stripe, which lets a technician set color by eye through a blue filter. Two RCA engineers filed for the first patent on a generator in 1951, CBS and SMPTE added the monitor-alignment strips in the late 1970s, and the current versions cover HD, UHD and HDR.
+- [One circle, many countries](https://testcard.cold.fyi/world/): From the 1970s, stations from Iceland to China put up the same pattern, the Philips PM5544, with a different name dropped into it. West Germany and the Soviet Union had patterns of their own, and there was a long tail of local cards with horses, crosses and transmitter codes. The names were there for engineers, and hobbyists used them to work out which country had just drifted into the living room.
+- [Music for a still picture](https://testcard.cold.fyi/music/): A test card needed a sound signal, and tone alone made for a long day. British limits on playing records pushed the BBC toward foreign recordings, credited to names like the Stuttgart Studio Orchestra and the Oslo Philharmonic, unannounced and not for sale. Some of the people who heard it grew attached, found each other in 1989 and have since re-created nearly every reel.
+- [Good night, and please turn off your set](https://testcard.cold.fyi/signoff/): For decades most television stations stopped every night, and they made a small ceremony of it: a prayer or a weather chart, a clock, an anthem, then a blank screen or a tone. Some closed because there was nothing left to show, and some because a government rationed the hours. Overnight programming and relaxed rules ended the habit country by country, though a few stations [still go dark at night](/now/).
+- [How to read a card and set up a screen](https://testcard.cold.fyi/setup/): Pick the Movie or Filmmaker picture mode, set the room light you actually watch in, then use a PLUGE pattern to set black and a white-step pattern to set the top end. After that, raise sharpness from the bottom and back off as soon as edges start to glow. Switch overscan off, choose the warm color setting and leave color and tint alone on a modern TV. HDR gets a separate and shorter check, because the TV does much of the adjusting itself.
+- [What is left when nothing is on](https://testcard.cold.fyi/now/): Almost nobody sees a test card on television by accident any more, because the gap in the schedule it used to fill has gone. Engineers still use the patterns daily, on LED walls and HDR monitors, and Netflix keeps a set in its search box. An empty screen now says "no signal" or "starting soon," and the old cards belong to collectors, watchmakers and the odd artist.
+
+## Tools and data
+- Test cards of the world, by broadcaster: https://testcard.cold.fyi/cards/ (data https://testcard.cold.fyi/cards.json)
+- Color bars, charts and line-up signals: https://testcard.cold.fyi/patterns/ (data https://testcard.cold.fyi/patterns.json)
+- Test card music: what played over the picture: https://testcard.cold.fyi/tunes/ (data https://testcard.cold.fyi/tunes.json)
+- How stations said good night, around the world: https://testcard.cold.fyi/signoffs/ (data https://testcard.cold.fyi/signoffs.json)
+- https://testcard.cold.fyi/sections.json, https://testcard.cold.fyi/sources.json, https://testcard.cold.fyi/timeline.json
+- Everything on one page: https://testcard.cold.fyi/all/
+
+## Sister guides
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1951-04-27",
+  "label": "RCA engineers file the color bar patent",
+  "detail": "Norbert D. Larky and David D. Holmes apply for a color test pattern generator.",
+  "source_url": "https://patents.google.com/patent/US2742525",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1953-12-17",
+  "label": "The FCC adopts NTSC color",
+  "detail": "Regular color service follows on January 23, 1954.",
+  "source_url": "https://pub.smpte.org/doc/eg27/20041108-pub/eg0027-2004_stable2010.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1956-04-17",
+  "label": "Color bar patent granted",
+  "detail": "US patent 2,742,525 is issued to Larky and Holmes, assigned to RCA.",
+  "source_url": "https://patents.google.com/patent/US2742525",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1959-05",
+  "label": "Tektronix introduces the 526 vectorscope",
+  "detail": "It sold for $1,800 in the 1959 catalog.",
+  "source_url": "https://w140.com/tekwiki/wiki/526",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1967-09",
+  "label": "PLUGE method published in the SMPTE journal",
+  "detail": "S. F. Quinn and C. A. Siocos describe how to adjust studio picture monitors with it.",
+  "source_url": "https://journal.smpte.org/periodicals/Journal%20of%20the%20SMPTE/76/9/18/",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1977",
+  "label": "CBS describes a monitor alignment bar signal",
+  "detail": "A. A. Goldberg's paper appears in the NAB engineering proceedings.",
+  "source_url": "https://worldradiohistory.com/Archive-NAB-Publications/Engineering-Proceedings/NAB-Proceedings-1977.pdf",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1978-02",
+  "label": "SMPTE publishes the alignment bars as a proposal",
+  "detail": "The SMPTE Journal prints the proposed recommendation.",
+  "source_url": "https://journal.smpte.org/periodicals/SMPTE%20Journal/87/2/14/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1990-03-28",
+  "label": "SMPTE approves EG 1-1990",
+  "detail": "The alignment bars become an engineering guideline, a revision of ECR 1-1978.",
+  "source_url": "https://pub.smpte.org/doc/eg1/19900328-pub/eg0001-1990_stable2004.pdf",
+  "era": "1970-1999"
+ },
+ {
+  "date": "2000-12-14",
+  "label": "Japan standardizes HD color bars",
+  "detail": "ARIB enacts STD-B28, Multiformat Color Bar.",
+  "source_url": "https://arib.or.jp/english/std_tr/broadcasting/desc/std-b28.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2002-06-19",
+  "label": "SMPTE approves RP 219",
+  "detail": "HD bars that convert down to familiar SD bars.",
+  "source_url": "https://pub.smpte.org/pub/rp219/Rp219-2002.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2002-10-02",
+  "label": "CBS receives a Technical Emmy for the alignment bars",
+  "detail": "The award was presented in New York.",
+  "source_url": "https://tvtechnology.com/news/2002-technical-emmys-awarded",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-10",
+  "label": "ITU publishes a report on television reference test patterns",
+  "detail": "Report BT.2575-0 describes patterns for system checks and daily use, including 4K and 8K HDR.",
+  "source_url": "https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2575-2026-PDF-E.pdf",
+  "era": "2000-now"
+ }
+]

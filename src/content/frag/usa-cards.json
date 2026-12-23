@@ -1,0 +1,82 @@
+[
+ {
+  "name": "RCA Indian-head pattern",
+  "broadcaster": "Many US stations",
+  "country": "United States",
+  "year": "1939 or 1940",
+  "system": "",
+  "shows": "Portrait of a Native American man in a war bonnet above circles, wedges, a grid and black bars",
+  "known_for": "The nearest thing the US had to a standard card",
+  "source_url": "https://davidsarnoff.tcnj.edu/?p=1108"
+ },
+ {
+  "name": "RCA 1698 monoscope pattern",
+  "broadcaster": "",
+  "country": "United States",
+  "year": "1939",
+  "system": "",
+  "shows": "Numbers and geometric shapes",
+  "known_for": "An RCA pattern tube from before the war",
+  "source_url": "https://earlytelevision.org/prewar_camera_tubes.html"
+ },
+ {
+  "name": "WGN-TV test pattern",
+  "broadcaster": "WGN-TV, Chicago",
+  "country": "United States",
+  "year": "1948",
+  "system": "",
+  "shows": "The profile of a \"Buffalo Indian,\" as William Friedkin remembered it",
+  "known_for": "Ran for several hours on the station's first full day",
+  "source_url": "https://wgntv.com/news/wgn_75th_anniversary/our-adventure-into-television-wgn-tv-at-the-dawn-of-a-new-era/amp/"
+ },
+ {
+  "name": "WNBT test pattern",
+  "broadcaster": "WNBT, New York",
+  "country": "United States",
+  "year": "1949",
+  "system": "",
+  "shows": "",
+  "known_for": "Printed in a 1949 servicemen's guide beside the Indian head",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "name": "WBKB test pattern",
+  "broadcaster": "WBKB, Chicago",
+  "country": "United States",
+  "year": "1949",
+  "system": "",
+  "shows": "",
+  "known_for": "Printed in a 1949 servicemen's guide beside the Indian head",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "name": "CBC Ottawa Indian-head pattern",
+  "broadcaster": "CBC, Ottawa",
+  "country": "Canada",
+  "year": "1953",
+  "system": "",
+  "shows": "The RCA Indian-head pattern",
+  "known_for": "Sent from a Marconi monoscope generator now in the Ingenium collection",
+  "source_url": "https://collection.ingenium.ca/en/id/1976.0271.001"
+ },
+ {
+  "name": "WQED test pattern postcard",
+  "broadcaster": "WQED, Pittsburgh",
+  "country": "United States",
+  "year": "1954",
+  "system": "",
+  "shows": "",
+  "known_for": "Mailed to members, who were asked to write on the back how the signal looked",
+  "source_url": "https://explorepahistory.com/displayimage.php%3FimgId=1-2-189A.html"
+ },
+ {
+  "name": "WBNS-TV custom monoscope pattern",
+  "broadcaster": "WBNS-TV, Columbus",
+  "country": "United States",
+  "year": "",
+  "system": "",
+  "shows": "",
+  "known_for": "A station's own pattern in a 2F21 tube, now at the Early Television Museum",
+  "source_url": "https://earlytelevision.org/rca_tk1c.html"
+ }
+]

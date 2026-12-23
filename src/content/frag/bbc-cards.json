@@ -1,0 +1,152 @@
+[
+ {
+  "name": "Test Card A",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "",
+  "system": "",
+  "shows": "Mainly frequency gratings and a circle",
+  "known_for": "First card the BBC transmitted for the trade",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "name": "Test Card B",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "",
+  "system": "",
+  "shows": "Card A with an added gray scale strip and the letterbox at the top",
+  "known_for": "Used for camera line-up at Alexandra Palace",
+  "source_url": "http://www.meldrum.co.uk/mhp/testcard/bbc_test.html"
+ },
+ {
+  "name": "Test Card C",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1948",
+  "system": "",
+  "shows": "Circle, gratings, grid and a stepped contrast wedge",
+  "known_for": "Lasted until the end of black and white",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "name": "Test Card C (BBC2 version)",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1964",
+  "system": "625 lines",
+  "shows": "Card C with altered gratings",
+  "known_for": "Took over from Test Card E",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "name": "Test Card D",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1964",
+  "system": "405 lines",
+  "shows": "",
+  "known_for": "First BBC card made to a technical specification",
+  "source_url": "http://www.meldrum.co.uk/mhp/testcard/bbc_test.html"
+ },
+ {
+  "name": "Test Card E",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1964",
+  "system": "625 lines",
+  "shows": "Same layout as D with finer, smoothly graded gratings",
+  "known_for": "Used on BBC2's opening day in London, then soon withdrawn",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "name": "Test Card F",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1967",
+  "system": "Color",
+  "shows": "A girl playing noughts and crosses with a toy clown",
+  "known_for": "First UK card in color and first with a person",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8356187/test-card-f-generator-electronic"
+ },
+ {
+  "name": "Test Card G",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1971",
+  "system": "Color",
+  "shows": "A modified Philips PM5544 pattern",
+  "known_for": "First electronically generated card the BBC used",
+  "source_url": "https://rewind.thetvroom.com/38779/features/the-history-of-the-bbc-trade-test-transmission-part-4-4/"
+ },
+ {
+  "name": "Test Card H",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "",
+  "system": "",
+  "shows": "",
+  "known_for": "Never broadcast, used for internal tests",
+  "source_url": "http://www.meldrum.co.uk/mhp/testcard/bbc_test.html"
+ },
+ {
+  "name": "Test Card J",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1999",
+  "system": "",
+  "shows": "Test Card F with a green square and flashing dots",
+  "known_for": "Revised version of F",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "name": "Test Card W",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1999",
+  "system": "16:9",
+  "shows": "",
+  "known_for": "An HD version followed on BBC HD",
+  "source_url": "https://rewind.thetvroom.com/articles/38771/"
+ },
+ {
+  "name": "HD version of Test Card W",
+  "broadcaster": "BBC HD",
+  "country": "United Kingdom",
+  "year": "2008",
+  "system": "",
+  "shows": "Test Card W in high definition",
+  "known_for": "Brought back with a lip-sync check, then dropped when BBC Two HD launched in 2013",
+  "source_url": "https://www.broadbandtvnews.com/2013/03/18/bbc-two-hd-signals-demise-of-the-testcard/"
+ },
+ {
+  "name": "BBC Test Card No. 61",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "",
+  "system": "",
+  "shows": "Printed portrait of a live model",
+  "known_for": "Flesh-tone reference for matching cameras",
+  "source_url": "https://journal.smpte.org/periodicals/SMPTE%20Journal/87/2/5/"
+ },
+ {
+  "name": "ITA Test Card C",
+  "broadcaster": "ITA",
+  "country": "United Kingdom",
+  "year": "1957",
+  "system": "",
+  "shows": "Card C with the letters ITA LICHFIELD",
+  "known_for": "Remembered by a Midlands viewer from 1957",
+  "source_url": "https://archive.bvws.org.uk/405alive/history/ita_trade_test.html"
+ },
+ {
+  "name": "ETP1",
+  "broadcaster": "IBA",
+  "country": "United Kingdom",
+  "year": "",
+  "system": "",
+  "shows": "Crosshatch, gray scale, gratings and white needle pulse, with no circle",
+  "known_for": "Service engineers missed the circle",
+  "source_url": "https://worldradiohistory.com/UK/Practical/Television/80s/Television-Servicing-UK-1982-06.pdf"
+ }
+]

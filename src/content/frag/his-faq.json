@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What is a TV test card for?",
+  "a": "It is a picture with known contents, used to check cameras, transmitters and TV sets. If it looks wrong on screen, suspect the equipment or the reception.",
+  "section": "basics"
+ },
+ {
+  "q": "Why did TV channels show a test card during the day?",
+  "a": "Dealers needed a picture to sell sets and installers needed one to adjust them, and there were few daytime programs.",
+  "section": "basics"
+ },
+ {
+  "q": "What is the circle on a test card for?",
+  "a": "It checks scan linearity. If the circle looks egg-shaped, the scan is uneven and the height, width or linearity controls need adjusting.",
+  "section": "basics"
+ },
+ {
+  "q": "Why is it called a test card?",
+  "a": "Early BBC examples were drawn on physical card, about 2 by 3 feet, and shown to a camera. The name stayed when they became slides, tubes and electronic signals.",
+  "section": "basics"
+ },
+ {
+  "q": "Can a test card cause burn-in?",
+  "a": "Yes. A chart left in front of a tube camera could burn into the pickup tube, and fixed bright images can still wear OLED pixels unevenly.",
+  "section": "basics"
+ },
+ {
+  "q": "What was the first test card on British TV?",
+  "a": "Test Card A was the first of the lettered BBC cards, broadcast after World War II. Simpler tuning signals had been used before the war.",
+  "section": "history"
+ },
+ {
+  "q": "Why was Felix the Cat used to test television?",
+  "a": "RCA used a Felix figure as a test subject for its mechanical scanners. In 1928 a 13-inch papier-mache version was placed on a record-player turntable and transmitted.",
+  "section": "history"
+ },
+ {
+  "q": "What is a monoscope?",
+  "a": "A tube with one picture printed on a metal plate inside it. An electron beam scans the plate and produces a steady video signal with no optical system.",
+  "section": "history"
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "date": "1926-12",
+  "label": "Takayanagi shows a character",
+  "detail": "Kenjiro Takayanagi displays the character イ on a cathode-ray tube. Accounts give December 25 or 26.",
+  "source_url": "https://www.nippon.com/en/japan-topics/b07235/",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1927-09-07",
+  "label": "Farnsworth sends a line",
+  "detail": "Philo Farnsworth's team in San Francisco transmits a black line on a slide.",
+  "source_url": "https://www.lindahall.org/about/news/scientist-of-the-day/philo-farnsworth/",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1928",
+  "label": "Felix on the turntable",
+  "detail": "RCA scans a 13-inch papier-mache Felix the Cat on a record-player turntable in New York.",
+  "source_url": "https://earlytelevision.org/rca_field_trls.html",
+  "era": "Before 1930"
+ },
+ {
+  "date": "1932",
+  "label": "A scanner for tuning signals",
+  "detail": "The BBC's 30-line studio at Broadcasting House has a scanner for titles and tuning signals drawn on small cards.",
+  "source_url": "https://www3.eng.cam.ac.uk/~hemh1/logiebaird/The%20London%20Television%20Service.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1936-08-26",
+  "label": "Music over a tuning image",
+  "detail": "Dealers get about 15 minutes to tune in before the RadiOlympia demonstration, with Duke Ellington playing.",
+  "source_url": "https://www.worldradiohistory.com/UK/UK-Books/Here's-Looking-at-You-British-Television-Norman-1984.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1938-04",
+  "label": "The monoscope in print",
+  "detail": "C. E. Burnett describes the RCA monoscope in RCA Review.",
+  "source_url": "https://www.worldradiohistory.com/ARCHIVE-RCA/RCA-Review/RCA-Review-1938-Apr.pdf",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1939-09-01",
+  "label": "Tuning signals, then war",
+  "detail": "The BBC runs about 20 minutes of tuning signals and closes at 12:35 p.m.",
+  "source_url": "https://www.illuminationsmedia.co.uk/?p=56028",
+  "era": "1930-1969"
+ },
+ {
+  "date": "1947-03-19",
+  "label": "Parliament hears the retailers",
+  "detail": "MPs ask for daytime transmissions. An extra hour, 1 to 2 p.m., has already started.",
+  "source_url": "https://api.parliament.uk/historic-hansard/commons/1947/mar/19/television-transmissions",
+  "era": "1930-1969"
+ },
+ {
+  "date": "2005",
+  "label": "A common digital pattern",
+  "detail": "The ITU approves BT.1729, a reference pattern for SD and HD.",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1729-0-200504-I!!PDF-E.pdf",
+  "era": "2000-now"
+ }
+]

@@ -1,0 +1,612 @@
+[
+ {
+  "name": "NBC test pattern",
+  "broadcaster": "NBC",
+  "country": "United States",
+  "year": "1939",
+  "system": "441 lines",
+  "shows": "Resolution wedges and bull's-eye circles",
+  "known_for": "Printed in RCA's 1939 service manual as the pattern NBC would transmit at periodic intervals",
+  "source_url": "https://www.worldradiohistory.com/ARCHIVE-RCA/RCA-Review/RCA-Practical-Television.pdf"
+ },
+ {
+  "name": "RCA 1698 monoscope pattern",
+  "broadcaster": "",
+  "country": "United States",
+  "year": "1939",
+  "system": "",
+  "shows": "Numbers and geometric shapes",
+  "known_for": "An RCA pattern tube from before the war",
+  "source_url": "https://earlytelevision.org/prewar_camera_tubes.html"
+ },
+ {
+  "name": "RCA Indian-head pattern",
+  "broadcaster": "Many US stations",
+  "country": "United States",
+  "year": "1939 or 1940",
+  "system": "",
+  "shows": "Portrait of a Native American man in a war bonnet above circles, wedges, a grid and black bars",
+  "known_for": "The nearest thing the US had to a standard card",
+  "source_url": "https://davidsarnoff.tcnj.edu/?p=1108"
+ },
+ {
+  "name": "Test Card C",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1948",
+  "system": "",
+  "shows": "Circle, gratings, grid and a stepped contrast wedge",
+  "known_for": "Lasted until the end of black and white",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "name": "WGN-TV test pattern",
+  "broadcaster": "WGN-TV, Chicago",
+  "country": "United States",
+  "year": "1948",
+  "system": "",
+  "shows": "The profile of a \"Buffalo Indian,\" as William Friedkin remembered it",
+  "known_for": "Ran for several hours on the station's first full day",
+  "source_url": "https://wgntv.com/news/wgn_75th_anniversary/our-adventure-into-television-wgn-tv-at-the-dawn-of-a-new-era/amp/"
+ },
+ {
+  "name": "WNBT test pattern",
+  "broadcaster": "WNBT, New York",
+  "country": "United States",
+  "year": "1949",
+  "system": "",
+  "shows": "",
+  "known_for": "Printed in a 1949 servicemen's guide beside the Indian head",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "name": "WBKB test pattern",
+  "broadcaster": "WBKB, Chicago",
+  "country": "United States",
+  "year": "1949",
+  "system": "",
+  "shows": "",
+  "known_for": "Printed in a 1949 servicemen's guide beside the Indian head",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "name": "RCA pattern on TV Tupi",
+  "broadcaster": "TV Tupi",
+  "country": "Brazil",
+  "year": "1950",
+  "system": "",
+  "shows": "Gray circles, lines and an American Indian's head",
+  "known_for": "Shown in the August 1950 tests with a voice-over about the pattern",
+  "source_url": "https://revistas.usp.br/Rumores/pt_BR/article/download/58935/61918/75709"
+ },
+ {
+  "name": "First Swiss test card",
+  "broadcaster": "Swiss Television / PTT",
+  "country": "Switzerland",
+  "year": "1953",
+  "system": "",
+  "shows": "Swiss cross and the service's name in German and French",
+  "known_for": "Used until 1958",
+  "source_url": "https://blog.nationalmuseum.ch/en/2021/07/television-test-card-distant-memory-of-the-nightly-broadcast-shutdown/"
+ },
+ {
+  "name": "CBC Ottawa Indian-head pattern",
+  "broadcaster": "CBC, Ottawa",
+  "country": "Canada",
+  "year": "1953",
+  "system": "",
+  "shows": "The RCA Indian-head pattern",
+  "known_for": "Sent from a Marconi monoscope generator now in the Ingenium collection",
+  "source_url": "https://collection.ingenium.ca/en/id/1976.0271.001"
+ },
+ {
+  "name": "Swiss test-operation card",
+  "broadcaster": "Swiss television",
+  "country": "Switzerland",
+  "year": "1953",
+  "system": "",
+  "shows": "Swiss cross with the service name in German and French",
+  "known_for": "Modeled on RCA's Indian-head pattern; used until 1958",
+  "source_url": "https://blog.nationalmuseum.ch/en/2021/07/television-test-card-distant-memory-of-the-nightly-broadcast-shutdown/"
+ },
+ {
+  "name": "Marly horse card",
+  "broadcaster": "RTF",
+  "country": "France",
+  "year": "1953",
+  "system": "",
+  "shows": "One of the Marly horses",
+  "known_for": "A cameraman variant appeared the same year",
+  "source_url": "https://www.vivelapub.fr/retrospective-la-mire-tv/"
+ },
+ {
+  "name": "WQED test pattern postcard",
+  "broadcaster": "WQED, Pittsburgh",
+  "country": "United States",
+  "year": "1954",
+  "system": "",
+  "shows": "",
+  "known_for": "Mailed to members, who were asked to write on the back how the signal looked",
+  "source_url": "https://explorepahistory.com/displayimage.php%3FimgId=1-2-189A.html"
+ },
+ {
+  "name": "First-broadcast monoszkóp",
+  "broadcaster": "Magyar Televízió",
+  "country": "Hungary",
+  "year": "1954",
+  "system": "",
+  "shows": "",
+  "known_for": "The card of the broadcaster's first broadcast; photograph in Budapest's Postal Museum",
+  "source_url": "https://bu.hu.museum-digital.org/pdf/object/676048.pdf?lang=en"
+ },
+ {
+  "name": "ITA Test Card C",
+  "broadcaster": "ITA",
+  "country": "United Kingdom",
+  "year": "1957",
+  "system": "",
+  "shows": "Card C with the letters ITA LICHFIELD",
+  "known_for": "Remembered by a Midlands viewer from 1957",
+  "source_url": "https://archive.bvws.org.uk/405alive/history/ita_trade_test.html"
+ },
+ {
+  "name": "PTT double-circle card",
+  "broadcaster": "PTT",
+  "country": "Switzerland",
+  "year": "1958",
+  "system": "",
+  "shows": "White double circle and a large PTT logo with the Swiss cross",
+  "known_for": "Dropped the word \"Television\" as redundant",
+  "source_url": "https://blog.nationalmuseum.ch/en/2021/07/television-test-card-distant-memory-of-the-nightly-broadcast-shutdown/"
+ },
+ {
+  "name": "Test Card C (BBC2 version)",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1964",
+  "system": "625 lines",
+  "shows": "Card C with altered gratings",
+  "known_for": "Took over from Test Card E",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "name": "Test Card D",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1964",
+  "system": "405 lines",
+  "shows": "",
+  "known_for": "First BBC card made to a technical specification",
+  "source_url": "http://www.meldrum.co.uk/mhp/testcard/bbc_test.html"
+ },
+ {
+  "name": "Test Card E",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1964",
+  "system": "625 lines",
+  "shows": "Same layout as D with finer, smoothly graded gratings",
+  "known_for": "Used on BBC2's opening day in London, then soon withdrawn",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "name": "ORTF card",
+  "broadcaster": "ORTF",
+  "country": "France",
+  "year": "1964",
+  "system": "",
+  "shows": "",
+  "known_for": "Dates from the change from RTF to ORTF",
+  "source_url": "https://www.vivelapub.fr/retrospective-la-mire-tv/"
+ },
+ {
+  "name": "Paddy Clarke card",
+  "broadcaster": "RTÉ",
+  "country": "Ireland",
+  "year": "1966",
+  "system": "405 and 625 lines",
+  "shows": "Separate frequency gratings for the two line standards",
+  "known_for": "Drawn in-house by engineer Paddy Clarke",
+  "source_url": "https://rewind.thetvroom.com/39106/features/the-history-of-test-cards-on-irish-tv/"
+ },
+ {
+  "name": "Test Card F",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1967",
+  "system": "Color",
+  "shows": "A girl playing noughts and crosses with a toy clown",
+  "known_for": "First UK card in color and first with a person",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8356187/test-card-f-generator-electronic"
+ },
+ {
+  "name": "Philips PM5544 (Norway)",
+  "broadcaster": "Televerket",
+  "country": "Norway",
+  "year": "1970",
+  "system": "color",
+  "shows": "Philips circle pattern",
+  "known_for": "Launched October 19, 1970",
+  "source_url": "https://www.eace.no/TV/Time.html"
+ },
+ {
+  "name": "UEIT",
+  "broadcaster": "Soviet television",
+  "country": "USSR",
+  "year": "1970",
+  "system": "SECAM",
+  "shows": "Border and color bars at 75 percent saturation, with a 1 kHz tone",
+  "known_for": "Second version went on air in 1971",
+  "source_url": "https://www.techinsider.ru/technologies/1687093-kartinka-so-zvukom-chto-oznachala-tablica-kotoruyu-ranshe-pokazyvali-na-tv-vo-vremya-profilaktiki/"
+ },
+ {
+  "name": "Test Card G",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1971",
+  "system": "Color",
+  "shows": "A modified Philips PM5544 pattern",
+  "known_for": "First electronically generated card the BBC used",
+  "source_url": "https://rewind.thetvroom.com/38779/features/the-history-of-the-bbc-trade-test-transmission-part-4-4/"
+ },
+ {
+  "name": "Swiss electronic color card",
+  "broadcaster": "PTT",
+  "country": "Switzerland",
+  "year": "1972",
+  "system": "",
+  "shows": "Grid, central circle with color and gray scales, and origin codes such as SRG and GNSO",
+  "known_for": "The code told engineers which studio or transmitter it came from",
+  "source_url": "https://blog.nationalmuseum.ch/en/2021/07/television-test-card-distant-memory-of-the-nightly-broadcast-shutdown/"
+ },
+ {
+  "name": "Philips PM5544 (RTÉ)",
+  "broadcaster": "RTÉ",
+  "country": "Ireland",
+  "year": "1972",
+  "system": "625 lines, also sent on 405",
+  "shows": "Philips circle pattern",
+  "known_for": "Arrived with the formal color service on January 1, 1972",
+  "source_url": "https://rewind.thetvroom.com/39106/features/the-history-of-test-cards-on-irish-tv/"
+ },
+ {
+  "name": "NZBC color trade pattern",
+  "broadcaster": "NZBC",
+  "country": "New Zealand",
+  "year": "1973",
+  "system": "",
+  "shows": "Color test pattern for the service trade",
+  "known_for": "9:30 a.m. to 1:15 p.m. on weekdays",
+  "source_url": "https://paperspast.natlib.govt.nz/newspapers/CHP19730331.2.11"
+ },
+ {
+  "name": "Philips PM5544 (Netherlands)",
+  "broadcaster": "PTT, then NOS",
+  "country": "Netherlands",
+  "year": "1974",
+  "system": "",
+  "shows": "Philips circle pattern",
+  "known_for": "PTT used it in the daytime for the trade before NOS adopted it",
+  "source_url": "https://radio-tv-nederland.nl/historie/testbeeld/testbeeld.html"
+ },
+ {
+  "name": "STW9 color test pattern",
+  "broadcaster": "STW9 Perth",
+  "country": "Australia",
+  "year": "1974",
+  "system": "",
+  "shows": "",
+  "known_for": "From the test period when patterns were limited to one hour a day",
+  "source_url": "https://www.nfsa.gov.au/stories/articles/colour-tv-part-2"
+ },
+ {
+  "name": "Test Card J",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1999",
+  "system": "",
+  "shows": "Test Card F with a green square and flashing dots",
+  "known_for": "Revised version of F",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "name": "Test Card W",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "1999",
+  "system": "16:9",
+  "shows": "",
+  "known_for": "An HD version followed on BBC HD",
+  "source_url": "https://rewind.thetvroom.com/articles/38771/"
+ },
+ {
+  "name": "HD version of Test Card W",
+  "broadcaster": "BBC HD",
+  "country": "United Kingdom",
+  "year": "2008",
+  "system": "",
+  "shows": "Test Card W in high definition",
+  "known_for": "Brought back with a lip-sync check, then dropped when BBC Two HD launched in 2013",
+  "source_url": "https://www.broadbandtvnews.com/2013/03/18/bbc-two-hd-signals-demise-of-the-testcard/"
+ },
+ {
+  "name": "KCTV widescreen card",
+  "broadcaster": "Korean Central Television",
+  "country": "North Korea",
+  "year": "2017",
+  "system": "HD widescreen",
+  "shows": "Includes the Korean word for stereo sound",
+  "known_for": "Debuted December 4, 2017",
+  "source_url": "https://www.northkoreatech.org/2017/12/05/kctv-widescreen-stereo-high-definition/"
+ },
+ {
+  "name": "Test Card A",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "",
+  "system": "",
+  "shows": "Mainly frequency gratings and a circle",
+  "known_for": "First card the BBC transmitted for the trade",
+  "source_url": "https://testcardcircle.org.uk/tchistory.html"
+ },
+ {
+  "name": "Test Card B",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "",
+  "system": "",
+  "shows": "Card A with an added gray scale strip and the letterbox at the top",
+  "known_for": "Used for camera line-up at Alexandra Palace",
+  "source_url": "http://www.meldrum.co.uk/mhp/testcard/bbc_test.html"
+ },
+ {
+  "name": "Test Card H",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "",
+  "system": "",
+  "shows": "",
+  "known_for": "Never broadcast, used for internal tests",
+  "source_url": "http://www.meldrum.co.uk/mhp/testcard/bbc_test.html"
+ },
+ {
+  "name": "BBC Test Card No. 61",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "",
+  "system": "",
+  "shows": "Printed portrait of a live model",
+  "known_for": "Flesh-tone reference for matching cameras",
+  "source_url": "https://journal.smpte.org/periodicals/SMPTE%20Journal/87/2/5/"
+ },
+ {
+  "name": "ETP1",
+  "broadcaster": "IBA",
+  "country": "United Kingdom",
+  "year": "",
+  "system": "",
+  "shows": "Crosshatch, gray scale, gratings and white needle pulse, with no circle",
+  "known_for": "Service engineers missed the circle",
+  "source_url": "https://worldradiohistory.com/UK/Practical/Television/80s/Television-Servicing-UK-1982-06.pdf"
+ },
+ {
+  "name": "WBNS-TV custom monoscope pattern",
+  "broadcaster": "WBNS-TV, Columbus",
+  "country": "United States",
+  "year": "",
+  "system": "",
+  "shows": "",
+  "known_for": "A station's own pattern in a 2F21 tube, now at the Early Television Museum",
+  "source_url": "https://earlytelevision.org/rca_tk1c.html"
+ },
+ {
+  "name": "RMA Resolution Chart 1946",
+  "broadcaster": "Dutch television",
+  "country": "Netherlands",
+  "year": "",
+  "system": "",
+  "shows": "Circles in each corner, on a card in front of a camera",
+  "known_for": "A 5:4 chart; NOS replaced it on March 1, 1975",
+  "source_url": "https://radio-tv-nederland.nl/historie/testbeeld/testbeeld.html"
+ },
+ {
+  "name": "Philips PM5540 (RÚV)",
+  "broadcaster": "RÚV",
+  "country": "Iceland",
+  "year": "",
+  "system": "",
+  "shows": "Black-and-white Philips circle pattern",
+  "known_for": "Photographed off air in Dunkirk, 2,019 km away, in 1971",
+  "source_url": "https://francoisf.wixsite.com/dxtv/islande"
+ },
+ {
+  "name": "Philips PM5544 (RÚV)",
+  "broadcaster": "RÚV",
+  "country": "Iceland",
+  "year": "",
+  "system": "",
+  "shows": "Philips circle pattern",
+  "known_for": "Photographed off air in Dunkirk in 1974",
+  "source_url": "https://francoisf.wixsite.com/dxtv/islande"
+ },
+ {
+  "name": "Philips PM5544 (TV1 SVERIGE)",
+  "broadcaster": "Swedish television",
+  "country": "Sweden",
+  "year": "",
+  "system": "",
+  "shows": "Philips circle pattern with TV1 SVERIGE",
+  "known_for": "Logged by DXers in Hungary",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "Philips PM5544 (DR DANMARK)",
+  "broadcaster": "Danmarks Radio",
+  "country": "Denmark",
+  "year": "",
+  "system": "",
+  "shows": "Philips circle pattern with DR DANMARK",
+  "known_for": "",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "Telefunken FuBK (Yle)",
+  "broadcaster": "Yle",
+  "country": "Finland",
+  "year": "",
+  "system": "",
+  "shows": "FuBK pattern",
+  "known_for": "Yle has not sent a test card since 2007",
+  "source_url": "https://nostalgia-tv.fi/tv-ajankuvat/tayteohjelmat/testikuva/"
+ },
+ {
+  "name": "Telefunken T05",
+  "broadcaster": "West German television",
+  "country": "Germany",
+  "year": "",
+  "system": "",
+  "shows": "Monoscope card",
+  "known_for": "Largely dropped by the mid-1970s",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "Telefunken FuBK",
+  "broadcaster": "West German regional broadcasters",
+  "country": "Germany",
+  "year": "",
+  "system": "",
+  "shows": "FuBK pattern",
+  "known_for": "Versions carried each regional broadcaster's name",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "Telefunken T05 (ORF)",
+  "broadcaster": "ORF",
+  "country": "Austria",
+  "year": "",
+  "system": "",
+  "shows": "Monoscope card",
+  "known_for": "In use until the early 1980s, then PM5544",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "TDF card",
+  "broadcaster": "TF1, Antenne 2, FR3 and later others",
+  "country": "France",
+  "year": "",
+  "system": "",
+  "shows": "One shared card across the channels",
+  "known_for": "Adopted after ORTF was split at the end of 1974; last seen January 6, 2002",
+  "source_url": "https://www.vivelapub.fr/retrospective-la-mire-tv/"
+ },
+ {
+  "name": "RAI monoscopio",
+  "broadcaster": "RAI",
+  "country": "Italy",
+  "year": "",
+  "system": "",
+  "shows": "Circle, grid, grayscale, multiburst and transmission center details",
+  "known_for": "Dropped from normal broadcasting in 1992; monthly technical tests to 2012",
+  "source_url": "https://www.geopop.it/monoscopio-rai-anni-60-a-cosa-serve-cose-come-si-usa/"
+ },
+ {
+  "name": "TVE carta de ajuste",
+  "broadcaster": "TVE",
+  "country": "Spain",
+  "year": "",
+  "system": "",
+  "shows": "Pattern patented by Philips",
+  "known_for": "In color from 1973; gone from Spanish channels in 2005",
+  "source_url": "https://elcierredigital.com/cultura-y-ocio/845002502/tve-homenajea-chicho-ibanez-serrador-aniversario-primera-emision-televisiva.html"
+ },
+ {
+  "name": "0249",
+  "broadcaster": "Soviet television",
+  "country": "USSR",
+  "year": "",
+  "system": "monochrome",
+  "shows": "Chart sent from a monoscope",
+  "known_for": "Used to check black-and-white pictures before UEIT was proposed",
+  "source_url": "https://vidachestvo.ru/images/9/90/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0.pdf"
+ },
+ {
+  "name": "EZO card",
+  "broadcaster": "Czechoslovak television",
+  "country": "Czechoslovakia",
+  "year": "",
+  "system": "monochrome",
+  "shows": "Black-and-white pattern with transmitter codes such as 06-DU",
+  "known_for": "Used on both programs until the 1980s",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "Philips PM5544 (MTV BUDAPEST)",
+  "broadcaster": "Magyar Televízió",
+  "country": "Hungary",
+  "year": "",
+  "system": "",
+  "shows": "Philips circle pattern with BUDAPEST",
+  "known_for": "In use until about mid-2009",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "TR.0782 card",
+  "broadcaster": "Magyar Televízió",
+  "country": "Hungary",
+  "year": "",
+  "system": "",
+  "shows": "Electronic pattern marked MTV-BUD",
+  "known_for": "Early to mid 1980s",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "Widescreen PM5644",
+  "broadcaster": "BRT",
+  "country": "Belgium",
+  "year": "",
+  "system": "",
+  "shows": "16:9 Philips circle pattern",
+  "known_for": "",
+  "source_url": "http://www.meldrum.co.uk/mhp/testcard/around_world.html"
+ },
+ {
+  "name": "Philips PM5544 (SBS)",
+  "broadcaster": "SBS",
+  "country": "Australia",
+  "year": "",
+  "system": "",
+  "shows": "Philips circle pattern",
+  "known_for": "On screen most of the day on channels 0 and 28",
+  "source_url": "https://www.cool386.com/digital/pattern.html"
+ },
+ {
+  "name": "Test Card F, Singapore version",
+  "broadcaster": "Singapore television",
+  "country": "Singapore",
+  "year": "",
+  "system": "",
+  "shows": "Four girls standing for four ethnic groups in place of the British picture",
+  "known_for": "",
+  "source_url": "https://www.ifanr.com/1353878"
+ },
+ {
+  "name": "CCTV card",
+  "broadcaster": "CCTV",
+  "country": "China",
+  "year": "",
+  "system": "",
+  "shows": "PM5544-based pattern",
+  "known_for": "Shown on Tuesday afternoons when stations were off for maintenance",
+  "source_url": "https://www.ifanr.com/1353878"
+ },
+ {
+  "name": "BBC tuning signal",
+  "broadcaster": "BBC",
+  "country": "United Kingdom",
+  "year": "c. 1937",
+  "system": "",
+  "shows": "",
+  "known_for": "Helping viewers adjust their controls before programs",
+  "source_url": "https://tvark.org/branding/bbc/bbc-tv/bbc-tv-1936"
+ }
+]

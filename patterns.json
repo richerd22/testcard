@@ -1,0 +1,218 @@
+[
+ {
+  "name": "RCA color test pattern",
+  "body": "RCA (Larky and Holmes)",
+  "year": "1951",
+  "kind": "Color bars",
+  "shows": "Red, blue, green and white bars above gray steps",
+  "used_for": "Primary-color test signals that do not depend on film dyes",
+  "source_url": "https://patents.google.com/patent/US2742525"
+ },
+ {
+  "name": "ColorChecker",
+  "body": "Macbeth (McCamy, Marcus and Davidson)",
+  "year": "1976",
+  "kind": "Chart",
+  "shows": "24 patches including light and dark skin and a six-step gray scale",
+  "used_for": "Judging color reproduction",
+  "source_url": "https://munsell.com/color-blog/color-reproduction-photography-printing-television-40-years-colorchecker/191/"
+ },
+ {
+  "name": "Color bar nomenclature (BT.471-1)",
+  "body": "ITU-R",
+  "year": "1986",
+  "kind": "Color bars",
+  "shows": "A four-number code for bar levels",
+  "used_for": "Naming bar signals without ambiguity",
+  "source_url": "https://itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.471-1-198607-I!!PDF-E.pdf"
+ },
+ {
+  "name": "SMPTE alignment color bars (EG 1)",
+  "body": "SMPTE",
+  "year": "1990",
+  "kind": "Color bars",
+  "shows": "Split-field bars plus chroma set strip and black set stripes",
+  "used_for": "Setting color, tint and black on picture monitors",
+  "source_url": "https://pub.smpte.org/doc/eg1/19900328-pub/eg0001-1990_stable2004.pdf"
+ },
+ {
+  "name": "PLUGE (BT.814)",
+  "body": "ITU-R",
+  "year": "1992",
+  "kind": "Test pattern",
+  "shows": "Stripes just below and above black, plus a brighter patch",
+  "used_for": "Setting black level and contrast",
+  "source_url": "https://itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.814-3-201712-I!!PDF-E.pdf"
+ },
+ {
+  "name": "Multiformat Color Bar (STD-B28)",
+  "body": "ARIB",
+  "year": "2000",
+  "kind": "Color bars",
+  "shows": "HDTV bars that also serve SDTV",
+  "used_for": "Managing HD and SD levels",
+  "source_url": "https://arib.or.jp/english/std_tr/broadcasting/desc/std-b28.html"
+ },
+ {
+  "name": "HD/SD compatible bars (RP 219)",
+  "body": "SMPTE",
+  "year": "2002",
+  "kind": "Color bars",
+  "shows": "75% bars in a 4:3 center, 40% gray sides, ramp and PLUGE",
+  "used_for": "Video level control and monitor color",
+  "source_url": "https://pub.smpte.org/pub/rp219/Rp219-2002.pdf"
+ },
+ {
+  "name": "16:9 and 4:3 reference pattern (BT.1729)",
+  "body": "ITU-R",
+  "year": "2005",
+  "kind": "Test pattern",
+  "shows": "Circle, bars, ramps, sweeps, edge markers and a lip-sync bar",
+  "used_for": "Checking picture, sound and timing with one image",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1729-0-200504-I!!PDF-E.pdf"
+ },
+ {
+  "name": "UHDTV Multiformat Color Bar (STD-B66)",
+  "body": "ARIB",
+  "year": "2015",
+  "kind": "Color bars",
+  "shows": "Bars for UHDTV video",
+  "used_for": "Managing UHD levels",
+  "source_url": "https://www.arib.or.jp/english/std_tr/broadcasting/desc/std-b66.html"
+ },
+ {
+  "name": "UHD compatible bars (RP 219-2)",
+  "body": "SMPTE",
+  "year": "2016",
+  "kind": "Color bars",
+  "shows": "The RP 219 layout for formats up to 7680 x 4320, SDR",
+  "used_for": "Checking and adjusting UHD equipment",
+  "source_url": "https://pub.smpte.org/pub/rp219-2/rp0219-2-2016.pdf"
+ },
+ {
+  "name": "HDR color bars (BT.2111)",
+  "body": "ITU-R",
+  "year": "2017",
+  "kind": "Color bars",
+  "shows": "HLG and PQ bars with BT.709 bars, ramp and near-black patches",
+  "used_for": "Checking color and level through HDR production",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2111-3-202505-I!!PDF-E.pdf"
+ },
+ {
+  "name": "HLG color bars (STD-B72)",
+  "body": "ARIB",
+  "year": "2018",
+  "kind": "Color bars",
+  "shows": "100% and 75% HLG bars, BT.709 bars, ramp and steps",
+  "used_for": "HLG level control and monitor adjustment",
+  "source_url": "https://www.arib.or.jp/english/html/overview/doc/2-STD-B72v1_2.pdf"
+ },
+ {
+  "name": "HLG color bars (Tech 3373)",
+  "body": "EBU",
+  "year": "2020",
+  "kind": "Color bars",
+  "shows": "HLG bars, saturation ramps, near-black ramp and pre-converted bars",
+  "used_for": "Checking HLG chains and conversion to HD",
+  "source_url": "https://knowledgehub.ebu.ch/files/live/sites/tech/files/shared/tech/tech3373.pdf"
+ },
+ {
+  "name": "Monitor test patterns (Tech 3325)",
+  "body": "EBU",
+  "year": "2022",
+  "kind": "Test pattern",
+  "shows": "PLUGE and EBU test patterns 1 to 5",
+  "used_for": "Measuring studio monitors",
+  "source_url": "https://knowledgehub.ebu.ch/publications/tech3325-testpatterns"
+ },
+ {
+  "name": "Ultra HD Benchmark",
+  "body": "Spears & Munsil",
+  "year": "2023",
+  "kind": "Test pattern",
+  "shows": "SDR, HDR10, HDR10+ and Dolby Vision patterns",
+  "used_for": "Calibrating and judging UHD screens",
+  "source_url": "https://spearsandmunsil.com/uhd-hdr-benchmark-2023/"
+ },
+ {
+  "name": "RS-189-A split-field bars",
+  "body": "EIA",
+  "year": "",
+  "kind": "Color bars",
+  "shows": "Seven 75% bars above -I, white, +Q and black",
+  "used_for": "General-purpose NTSC test signal",
+  "source_url": "https://www.tvtechnology.com/miscellaneous/transition-to-digital-inside-color-bars"
+ },
+ {
+  "name": "EBU bars (100/0/75/0)",
+  "body": "EBU",
+  "year": "",
+  "kind": "Color bars",
+  "shows": "Full white bar, 75% colored bars, black",
+  "used_for": "",
+  "source_url": "http://blog.videoq.com/2018/10/28/color-bars-reference-levels/"
+ },
+ {
+  "name": "AVS HD 709",
+  "body": "AVS HD 709 project",
+  "year": "",
+  "kind": "Test pattern",
+  "shows": "Black and white clipping, sharpness and overscan patterns",
+  "used_for": "Setting up an HD screen at home",
+  "source_url": "https://shambarger.net/public/scott/Manuals/Patterns-AVCHD-MP4.pdf"
+ },
+ {
+  "name": "ChromaDuMonde",
+  "body": "DSC Labs",
+  "year": "",
+  "kind": "Chart",
+  "shows": "24 color chips, 11-step gray scale and skin-tone patches",
+  "used_for": "Setting up broadcast cameras",
+  "source_url": "https://tvtechnology.com/equipment/dsc-labs-chroma-dumonde-camera-alignment-chart"
+ },
+ {
+  "name": "Gray Card Plus",
+  "body": "Kodak",
+  "year": "",
+  "kind": "Chart",
+  "shows": "18% gray with patches at 3% and 90% reflectance",
+  "used_for": "Exposure and color balance",
+  "source_url": "https://www.kodak.com/en/motion/page/gray-card/"
+ },
+ {
+  "name": "Siemens star",
+  "body": "",
+  "year": "",
+  "kind": "Chart",
+  "shows": "A star pattern that gets finer toward the center",
+  "used_for": "Measuring fine detail in cameras and lenses",
+  "source_url": "https://docs.imatest.com/docs/starchart"
+ },
+ {
+  "name": "SMPTE line-up tone (-20 dBFS)",
+  "body": "SMPTE",
+  "year": "",
+  "kind": "Audio",
+  "shows": "Steady tone 20 dB below digital full scale",
+  "used_for": "Matching audio levels",
+  "source_url": "https://itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1726-0-200504-I!!PDF-E.pdf"
+ },
+ {
+  "name": "EBU line-up tone (-18 dBFS)",
+  "body": "EBU",
+  "year": "",
+  "kind": "Audio",
+  "shows": "Steady tone 18 dB below digital full scale",
+  "used_for": "Matching audio levels",
+  "source_url": "https://itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1726-0-200504-I!!PDF-E.pdf"
+ },
+ {
+  "name": "Loudness check tone (-23 dBTP)",
+  "body": "EBU",
+  "year": "",
+  "kind": "Audio",
+  "shows": "1 kHz sine on both stereo channels, equal to -23 LUFS",
+  "used_for": "Checking a loudness meter",
+  "source_url": "https://tech.ebu.ch/docs/tech/tech3344.pdf"
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "term": "PM5544",
+  "definition": "Philips' combined color and monochrome pattern generator, and the name most people use for the circle pattern it makes.",
+  "section": "world",
+  "source_url": "https://tubedata.altanatubes.com.br/other/sos/Philips_TV-MeasuringEquipment_1980.pdf"
+ },
+ {
+  "term": "PM5540",
+  "definition": "The black-and-white Philips generator, with a circle about 75 percent of picture height.",
+  "section": "world",
+  "source_url": "https://tubedata.altanatubes.com.br/other/sos/Philips_TV-MeasuringEquipment_1980.pdf"
+ },
+ {
+  "term": "PM5543",
+  "definition": "An optional text unit for the PM5544 that wrote two short rows of characters, for the station or channel name.",
+  "section": "world",
+  "source_url": "https://tubedata.altanatubes.com.br/other/sos/Philips_TV-MeasuringEquipment_1980.pdf"
+ },
+ {
+  "term": "PM5644",
+  "definition": "A later Philips generator that stored its pattern in memory chips and came in PAL, SECAM, NTSC and PAL-M versions.",
+  "section": "world",
+  "source_url": "https://www.mattmillman.com/a-quick-look-at-some-pattern-generators-pm5631-pm5644/"
+ },
+ {
+  "term": "FuBK",
+  "definition": "A West German test pattern with a crosshatch and circle, bars, gray steps, frequency bursts and PAL decoder checks.",
+  "section": "world",
+  "source_url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/7bm25/7BM25_0E.pdf"
+ },
+ {
+  "term": "T05",
+  "definition": "A Telefunken monoscope card, largely gone from West Germany by the mid-1970s and used in Austria to the early 1980s.",
+  "section": "world",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "term": "UEIT",
+  "definition": "The Soviet universal electrical test table, proposed in 1970 as one chart for both color and black-and-white sets.",
+  "section": "world",
+  "source_url": "https://vidachestvo.ru/images/9/90/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0.pdf"
+ },
+ {
+  "term": "0249",
+  "definition": "A Soviet black-and-white test chart, sent from a monoscope.",
+  "section": "world",
+  "source_url": "https://vidachestvo.ru/images/9/90/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0.pdf"
+ },
+ {
+  "term": "Multiburst",
+  "definition": "A row of fine line groups at rising frequencies that shows how much detail a system passes.",
+  "section": "world",
+  "source_url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/7bm25/7BM25_0E.pdf"
+ },
+ {
+  "term": "Origin code",
+  "definition": "Letters on a card naming the studio or transmitter, such as GNSO for Monte Generoso in Switzerland.",
+  "section": "world",
+  "source_url": "https://blog.nationalmuseum.ch/en/2021/07/television-test-card-distant-memory-of-the-nightly-broadcast-shutdown/"
+ },
+ {
+  "term": "Carta de ajuste",
+  "definition": "The Spanish name for a test card, a test signal shown when there were no programs.",
+  "section": "world",
+  "source_url": "https://www.formulatv.com/noticias/12333/carta-de-ajuste-los-tecnicos-exigian-a-tve-comenzar-las-emisiones-antes-de-las-1400-horas/"
+ },
+ {
+  "term": "Mire",
+  "definition": "The French name for a test card.",
+  "section": "world",
+  "source_url": "https://www.vivelapub.fr/retrospective-la-mire-tv/"
+ },
+ {
+  "term": "Monoscopio",
+  "definition": "The Italian name for a test card, and for the device that generated it.",
+  "section": "world",
+  "source_url": "https://www.geopop.it/monoscopio-rai-anni-60-a-cosa-serve-cose-come-si-usa/"
+ },
+ {
+  "term": "TV DX",
+  "definition": "The hobby of receiving television from as far away as possible.",
+  "section": "world",
+  "source_url": "https://hackaday.com/2015/11/18/tv-going-the-distance-propagation"
+ },
+ {
+  "term": "Sporadic E",
+  "definition": "Patches of ionization high in the atmosphere that can bounce TV signals up to about 1,400 miles.",
+  "section": "world",
+  "source_url": "https://hackaday.com/2015/11/18/tv-going-the-distance-propagation"
+ },
+ {
+  "term": "Zone plate",
+  "definition": "A test pattern that sweeps through fine detail in two directions at once, exposing coding and sampling faults.",
+  "section": "world",
+  "source_url": "https://journal.smpte.org/periodicals/SMPTE%20Journal/88/11/7/"
+ },
+ {
+  "term": "LED wall template",
+  "definition": "An image that gives an LED wall's resolution and marks its origin pixel, used when setting up the wall's processors.",
+  "section": "now",
+  "source_url": "https://plsn.com/articles/video-digerati/video-testing-images/"
+ },
+ {
+  "term": "Snow",
+  "definition": "The random dots an analog set shows on an empty channel, made of circuit noise, stray radio and a trace of cosmic background radiation.",
+  "section": "now",
+  "source_url": "https://www.howtogeek.com/840090/why-dont-tvs-have-static-and-white-noise-anymore/"
+ }
+]

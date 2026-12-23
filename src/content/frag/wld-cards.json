@@ -1,0 +1,352 @@
+[
+ {
+  "name": "Swiss test-operation card",
+  "broadcaster": "Swiss television",
+  "country": "Switzerland",
+  "year": "1953",
+  "system": "",
+  "shows": "Swiss cross with the service name in German and French",
+  "known_for": "Modeled on RCA's Indian-head pattern; used until 1958",
+  "source_url": "https://blog.nationalmuseum.ch/en/2021/07/television-test-card-distant-memory-of-the-nightly-broadcast-shutdown/"
+ },
+ {
+  "name": "PTT double-circle card",
+  "broadcaster": "PTT",
+  "country": "Switzerland",
+  "year": "1958",
+  "system": "",
+  "shows": "White double circle and a large PTT logo with the Swiss cross",
+  "known_for": "Dropped the word \"Television\" as redundant",
+  "source_url": "https://blog.nationalmuseum.ch/en/2021/07/television-test-card-distant-memory-of-the-nightly-broadcast-shutdown/"
+ },
+ {
+  "name": "Swiss electronic color card",
+  "broadcaster": "PTT",
+  "country": "Switzerland",
+  "year": "1972",
+  "system": "",
+  "shows": "Grid, central circle with color and gray scales, and origin codes such as SRG and GNSO",
+  "known_for": "The code told engineers which studio or transmitter it came from",
+  "source_url": "https://blog.nationalmuseum.ch/en/2021/07/television-test-card-distant-memory-of-the-nightly-broadcast-shutdown/"
+ },
+ {
+  "name": "Paddy Clarke card",
+  "broadcaster": "RTÉ",
+  "country": "Ireland",
+  "year": "1966",
+  "system": "405 and 625 lines",
+  "shows": "Separate frequency gratings for the two line standards",
+  "known_for": "Drawn in-house by engineer Paddy Clarke",
+  "source_url": "https://rewind.thetvroom.com/39106/features/the-history-of-test-cards-on-irish-tv/"
+ },
+ {
+  "name": "Philips PM5544 (RTÉ)",
+  "broadcaster": "RTÉ",
+  "country": "Ireland",
+  "year": "1972",
+  "system": "625 lines, also sent on 405",
+  "shows": "Philips circle pattern",
+  "known_for": "Arrived with the formal color service on January 1, 1972",
+  "source_url": "https://rewind.thetvroom.com/39106/features/the-history-of-test-cards-on-irish-tv/"
+ },
+ {
+  "name": "RMA Resolution Chart 1946",
+  "broadcaster": "Dutch television",
+  "country": "Netherlands",
+  "year": "",
+  "system": "",
+  "shows": "Circles in each corner, on a card in front of a camera",
+  "known_for": "A 5:4 chart; NOS replaced it on March 1, 1975",
+  "source_url": "https://radio-tv-nederland.nl/historie/testbeeld/testbeeld.html"
+ },
+ {
+  "name": "Philips PM5544 (Netherlands)",
+  "broadcaster": "PTT, then NOS",
+  "country": "Netherlands",
+  "year": "1974",
+  "system": "",
+  "shows": "Philips circle pattern",
+  "known_for": "PTT used it in the daytime for the trade before NOS adopted it",
+  "source_url": "https://radio-tv-nederland.nl/historie/testbeeld/testbeeld.html"
+ },
+ {
+  "name": "Philips PM5544 (Norway)",
+  "broadcaster": "Televerket",
+  "country": "Norway",
+  "year": "1970",
+  "system": "color",
+  "shows": "Philips circle pattern",
+  "known_for": "Launched October 19, 1970",
+  "source_url": "https://www.eace.no/TV/Time.html"
+ },
+ {
+  "name": "Philips PM5540 (RÚV)",
+  "broadcaster": "RÚV",
+  "country": "Iceland",
+  "year": "",
+  "system": "",
+  "shows": "Black-and-white Philips circle pattern",
+  "known_for": "Photographed off air in Dunkirk, 2,019 km away, in 1971",
+  "source_url": "https://francoisf.wixsite.com/dxtv/islande"
+ },
+ {
+  "name": "Philips PM5544 (RÚV)",
+  "broadcaster": "RÚV",
+  "country": "Iceland",
+  "year": "",
+  "system": "",
+  "shows": "Philips circle pattern",
+  "known_for": "Photographed off air in Dunkirk in 1974",
+  "source_url": "https://francoisf.wixsite.com/dxtv/islande"
+ },
+ {
+  "name": "Philips PM5544 (TV1 SVERIGE)",
+  "broadcaster": "Swedish television",
+  "country": "Sweden",
+  "year": "",
+  "system": "",
+  "shows": "Philips circle pattern with TV1 SVERIGE",
+  "known_for": "Logged by DXers in Hungary",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "Philips PM5544 (DR DANMARK)",
+  "broadcaster": "Danmarks Radio",
+  "country": "Denmark",
+  "year": "",
+  "system": "",
+  "shows": "Philips circle pattern with DR DANMARK",
+  "known_for": "",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "Telefunken FuBK (Yle)",
+  "broadcaster": "Yle",
+  "country": "Finland",
+  "year": "",
+  "system": "",
+  "shows": "FuBK pattern",
+  "known_for": "Yle has not sent a test card since 2007",
+  "source_url": "https://nostalgia-tv.fi/tv-ajankuvat/tayteohjelmat/testikuva/"
+ },
+ {
+  "name": "Telefunken T05",
+  "broadcaster": "West German television",
+  "country": "Germany",
+  "year": "",
+  "system": "",
+  "shows": "Monoscope card",
+  "known_for": "Largely dropped by the mid-1970s",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "Telefunken FuBK",
+  "broadcaster": "West German regional broadcasters",
+  "country": "Germany",
+  "year": "",
+  "system": "",
+  "shows": "FuBK pattern",
+  "known_for": "Versions carried each regional broadcaster's name",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "Telefunken T05 (ORF)",
+  "broadcaster": "ORF",
+  "country": "Austria",
+  "year": "",
+  "system": "",
+  "shows": "Monoscope card",
+  "known_for": "In use until the early 1980s, then PM5544",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "Marly horse card",
+  "broadcaster": "RTF",
+  "country": "France",
+  "year": "1953",
+  "system": "",
+  "shows": "One of the Marly horses",
+  "known_for": "A cameraman variant appeared the same year",
+  "source_url": "https://www.vivelapub.fr/retrospective-la-mire-tv/"
+ },
+ {
+  "name": "ORTF card",
+  "broadcaster": "ORTF",
+  "country": "France",
+  "year": "1964",
+  "system": "",
+  "shows": "",
+  "known_for": "Dates from the change from RTF to ORTF",
+  "source_url": "https://www.vivelapub.fr/retrospective-la-mire-tv/"
+ },
+ {
+  "name": "TDF card",
+  "broadcaster": "TF1, Antenne 2, FR3 and later others",
+  "country": "France",
+  "year": "",
+  "system": "",
+  "shows": "One shared card across the channels",
+  "known_for": "Adopted after ORTF was split at the end of 1974; last seen January 6, 2002",
+  "source_url": "https://www.vivelapub.fr/retrospective-la-mire-tv/"
+ },
+ {
+  "name": "RAI monoscopio",
+  "broadcaster": "RAI",
+  "country": "Italy",
+  "year": "",
+  "system": "",
+  "shows": "Circle, grid, grayscale, multiburst and transmission center details",
+  "known_for": "Dropped from normal broadcasting in 1992; monthly technical tests to 2012",
+  "source_url": "https://www.geopop.it/monoscopio-rai-anni-60-a-cosa-serve-cose-come-si-usa/"
+ },
+ {
+  "name": "TVE carta de ajuste",
+  "broadcaster": "TVE",
+  "country": "Spain",
+  "year": "",
+  "system": "",
+  "shows": "Pattern patented by Philips",
+  "known_for": "In color from 1973; gone from Spanish channels in 2005",
+  "source_url": "https://elcierredigital.com/cultura-y-ocio/845002502/tve-homenajea-chicho-ibanez-serrador-aniversario-primera-emision-televisiva.html"
+ },
+ {
+  "name": "0249",
+  "broadcaster": "Soviet television",
+  "country": "USSR",
+  "year": "",
+  "system": "monochrome",
+  "shows": "Chart sent from a monoscope",
+  "known_for": "Used to check black-and-white pictures before UEIT was proposed",
+  "source_url": "https://vidachestvo.ru/images/9/90/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0.pdf"
+ },
+ {
+  "name": "UEIT",
+  "broadcaster": "Soviet television",
+  "country": "USSR",
+  "year": "1970",
+  "system": "SECAM",
+  "shows": "Border and color bars at 75 percent saturation, with a 1 kHz tone",
+  "known_for": "Second version went on air in 1971",
+  "source_url": "https://www.techinsider.ru/technologies/1687093-kartinka-so-zvukom-chto-oznachala-tablica-kotoruyu-ranshe-pokazyvali-na-tv-vo-vremya-profilaktiki/"
+ },
+ {
+  "name": "EZO card",
+  "broadcaster": "Czechoslovak television",
+  "country": "Czechoslovakia",
+  "year": "",
+  "system": "monochrome",
+  "shows": "Black-and-white pattern with transmitter codes such as 06-DU",
+  "known_for": "Used on both programs until the 1980s",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "First-broadcast monoszkóp",
+  "broadcaster": "Magyar Televízió",
+  "country": "Hungary",
+  "year": "1954",
+  "system": "",
+  "shows": "",
+  "known_for": "The card of the broadcaster's first broadcast; photograph in Budapest's Postal Museum",
+  "source_url": "https://bu.hu.museum-digital.org/pdf/object/676048.pdf?lang=en"
+ },
+ {
+  "name": "Philips PM5544 (MTV BUDAPEST)",
+  "broadcaster": "Magyar Televízió",
+  "country": "Hungary",
+  "year": "",
+  "system": "",
+  "shows": "Philips circle pattern with BUDAPEST",
+  "known_for": "In use until about mid-2009",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "TR.0782 card",
+  "broadcaster": "Magyar Televízió",
+  "country": "Hungary",
+  "year": "",
+  "system": "",
+  "shows": "Electronic pattern marked MTV-BUD",
+  "known_for": "Early to mid 1980s",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "name": "Widescreen PM5644",
+  "broadcaster": "BRT",
+  "country": "Belgium",
+  "year": "",
+  "system": "",
+  "shows": "16:9 Philips circle pattern",
+  "known_for": "",
+  "source_url": "http://www.meldrum.co.uk/mhp/testcard/around_world.html"
+ },
+ {
+  "name": "STW9 color test pattern",
+  "broadcaster": "STW9 Perth",
+  "country": "Australia",
+  "year": "1974",
+  "system": "",
+  "shows": "",
+  "known_for": "From the test period when patterns were limited to one hour a day",
+  "source_url": "https://www.nfsa.gov.au/stories/articles/colour-tv-part-2"
+ },
+ {
+  "name": "Philips PM5544 (SBS)",
+  "broadcaster": "SBS",
+  "country": "Australia",
+  "year": "",
+  "system": "",
+  "shows": "Philips circle pattern",
+  "known_for": "On screen most of the day on channels 0 and 28",
+  "source_url": "https://www.cool386.com/digital/pattern.html"
+ },
+ {
+  "name": "NZBC color trade pattern",
+  "broadcaster": "NZBC",
+  "country": "New Zealand",
+  "year": "1973",
+  "system": "",
+  "shows": "Color test pattern for the service trade",
+  "known_for": "9:30 a.m. to 1:15 p.m. on weekdays",
+  "source_url": "https://paperspast.natlib.govt.nz/newspapers/CHP19730331.2.11"
+ },
+ {
+  "name": "Test Card F, Singapore version",
+  "broadcaster": "Singapore television",
+  "country": "Singapore",
+  "year": "",
+  "system": "",
+  "shows": "Four girls standing for four ethnic groups in place of the British picture",
+  "known_for": "",
+  "source_url": "https://www.ifanr.com/1353878"
+ },
+ {
+  "name": "CCTV card",
+  "broadcaster": "CCTV",
+  "country": "China",
+  "year": "",
+  "system": "",
+  "shows": "PM5544-based pattern",
+  "known_for": "Shown on Tuesday afternoons when stations were off for maintenance",
+  "source_url": "https://www.ifanr.com/1353878"
+ },
+ {
+  "name": "KCTV widescreen card",
+  "broadcaster": "Korean Central Television",
+  "country": "North Korea",
+  "year": "2017",
+  "system": "HD widescreen",
+  "shows": "Includes the Korean word for stereo sound",
+  "known_for": "Debuted December 4, 2017",
+  "source_url": "https://www.northkoreatech.org/2017/12/05/kctv-widescreen-stereo-high-definition/"
+ },
+ {
+  "name": "RCA pattern on TV Tupi",
+  "broadcaster": "TV Tupi",
+  "country": "Brazil",
+  "year": "1950",
+  "system": "",
+  "shows": "Gray circles, lines and an American Indian's head",
+  "known_for": "Shown in the August 1950 tests with a voice-over about the pattern",
+  "source_url": "https://revistas.usp.br/Rumores/pt_BR/article/download/58935/61918/75709"
+ }
+]

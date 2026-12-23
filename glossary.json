@@ -1,0 +1,464 @@
+[
+ {
+  "term": "-I and +Q",
+  "definition": "Dark blue and purple patches taken from the two color axes of NTSC.",
+  "section": "bars",
+  "source_url": "https://www.tvtechnology.com/miscellaneous/transition-to-digital-inside-color-bars"
+ },
+ {
+  "term": "0249",
+  "definition": "A Soviet black-and-white test chart, sent from a monoscope.",
+  "section": "world",
+  "source_url": "https://vidachestvo.ru/images/9/90/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0.pdf"
+ },
+ {
+  "term": "1699",
+  "definition": "RCA's custom-order monoscope tube, made with a single station's own pattern and call sign.",
+  "section": "indianhead",
+  "source_url": "https://earlytelevision.org/prewar_camera_tubes.html"
+ },
+ {
+  "term": "2F21",
+  "definition": "RCA's five-inch monoscope tube carrying the Indian-head pattern.",
+  "section": "indianhead",
+  "source_url": "https://radiomuseum.org/tubes/tube_2f21.html"
+ },
+ {
+  "term": "75% bars",
+  "definition": "Bars whose colors are driven to 75 percent of full level, which kept analog transmitters from overloading.",
+  "section": "bars",
+  "source_url": "https://www.tvtechnology.com/miscellaneous/transition-to-digital-inside-color-bars"
+ },
+ {
+  "term": "Aspect ratio",
+  "definition": "Picture width compared with height, 4:3 on the Indian-head card, whose grid is 8 squares by 6.",
+  "section": "indianhead",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "term": "Blue-only",
+  "definition": "Viewing a screen with red and green switched off or filtered out, to set color and tint.",
+  "section": "setup",
+  "source_url": "https://www.svconline.com/?p=92499"
+ },
+ {
+  "term": "Burn-in",
+  "definition": "A lasting trace left in a camera tube or screen by an image held still too long.",
+  "section": "basics",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8355525/cathodeon-monicon-tube-with-test-card-c-bbc-version-cathode-ray-tube"
+ },
+ {
+  "term": "Carta de ajuste",
+  "definition": "The Spanish name for a test card, a test signal shown when there were no programs.",
+  "section": "world",
+  "source_url": "https://www.formulatv.com/noticias/12333/carta-de-ajuste-los-tecnicos-exigian-a-tve-comenzar-las-emisiones-antes-de-las-1400-horas/"
+ },
+ {
+  "term": "Castellations",
+  "definition": "The alternating black and white blocks around the edge of a card, used to check picture size and sync separation.",
+  "section": "basics",
+  "source_url": "https://archive.bvws.org.uk/thevalvepage/tvyears/articals/testcard_c/testcard_c.htm"
+ },
+ {
+  "term": "Closed period",
+  "definition": "Hours when British television had to stay off the air, such as 6 to 7 p.m. on weekdays until February 1957.",
+  "section": "signoff",
+  "source_url": "https://api.parliament.uk/historic-hansard/lords/1956/dec/13/television-broadcasting-hours"
+ },
+ {
+  "term": "Closedown",
+  "definition": "The British and Irish name for the end of a station's broadcasting day and the routine that marked it.",
+  "section": "signoff",
+  "source_url": "https://rewind.thetvroom.com/44146/channel-presentation/bbc-one-closedown-27th-april-1986/"
+ },
+ {
+  "term": "Convergence",
+  "definition": "How well the red, green and blue pictures line up in a color tube. Errors show as colored fringes.",
+  "section": "bbc",
+  "source_url": "https://designobserver.com/mysterious-disappearance-of-carol-hersee/"
+ },
+ {
+  "term": "D65",
+  "definition": "The reference white used for HD viewing, at x 0.3127, y 0.3290.",
+  "section": "setup",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2035-0-201307-I!!PDF-E.pdf"
+ },
+ {
+  "term": "Dagsluiting",
+  "definition": "A Dutch closing talk by a Catholic or Protestant clergyman.",
+  "section": "signoff",
+  "source_url": "https://dbnl.org/tekst/luyk006stil01_01/luyk006stil01_01_0014.php"
+ },
+ {
+  "term": "dBFS",
+  "definition": "Decibels relative to full scale, the highest value a digital audio system can hold. Line-up tones sit at -20 or -18.",
+  "section": "bars",
+  "source_url": "https://www.soundonsound.com/techniques/sos-audio-test-files"
+ },
+ {
+  "term": "ETP1",
+  "definition": "Electronic Test Pattern 1, the IBA pattern described in a leaflet of September 1979.",
+  "section": "bbc",
+  "source_url": "https://www.sub-tv.co.uk/etp1"
+ },
+ {
+  "term": "Flesh-tone reference",
+  "definition": "A picture of skin used to match color cameras, such as the BBC camera card No. 61.",
+  "section": "bbc",
+  "source_url": "https://journal.smpte.org/periodicals/SMPTE%20Journal/87/2/5/"
+ },
+ {
+  "term": "Flying-spot scanner",
+  "definition": "A device that sweeps a spot of light from a cathode-ray tube over a slide and reads the result with a phototube.",
+  "section": "history",
+  "source_url": "https://core.ac.uk/download/36707752.pdf"
+ },
+ {
+  "term": "Foreign Recordings Unit",
+  "definition": "The BBC department, later called International Recordings, that compiled the test card tapes.",
+  "section": "music",
+  "source_url": "https://www.bvws.org.uk/publications/405alive/pdf/405_Alive_07.pdf"
+ },
+ {
+  "term": "Frequency grating",
+  "definition": "A block of evenly spaced stripes that corresponds to one video frequency, such as 2.5 MHz, used to check fine detail.",
+  "section": "basics",
+  "source_url": "https://archive.bvws.org.uk/thevalvepage/tvyears/articals/testcard_c/testcard_c.htm"
+ },
+ {
+  "term": "FuBK",
+  "definition": "A West German test pattern with a crosshatch and circle, bars, gray steps, frequency bursts and PAL decoder checks.",
+  "section": "world",
+  "source_url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/7bm25/7BM25_0E.pdf"
+ },
+ {
+  "term": "Ghost",
+  "definition": "A faint second copy of the picture, displaced to one side, caused by a reflected signal.",
+  "section": "basics",
+  "source_url": "https://www.worldradiohistory.com/ARCHIVE-RCA/RCA-Review/RCA-Practical-Television.pdf"
+ },
+ {
+  "term": "Gray card",
+  "definition": "A neutral card with 18 percent reflectance, used for exposure and color balance.",
+  "section": "setup",
+  "source_url": "https://www.kodak.com/en/motion/page/gray-card/"
+ },
+ {
+  "term": "Gray scale",
+  "definition": "A row of steps from white to black used to set brightness and contrast.",
+  "section": "basics",
+  "source_url": "https://archive.bvws.org.uk/thevalvepage/tvyears/articals/testcard_c/testcard_c.htm"
+ },
+ {
+  "term": "High Flight",
+  "definition": "A 1941 poem by pilot John Gillespie Magee Jr., read over Air Force film that US stations used as a sign-off.",
+  "section": "signoff",
+  "source_url": "https://www.heraldnet.com/life/remember-when-tv-signed-off"
+ },
+ {
+  "term": "HLG",
+  "definition": "Hybrid Log-Gamma, one of the two HDR systems covered by the ITU's HDR color bars.",
+  "section": "bars",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2111-3-202505-I!!PDF-E.pdf"
+ },
+ {
+  "term": "Infomercial",
+  "definition": "A program-length advertisement, often half an hour, sold into late-night time.",
+  "section": "signoff",
+  "source_url": "https://content.time.com/time/subscriber/article/0,33009,973191-1,00.html"
+ },
+ {
+  "term": "Interlace",
+  "definition": "Drawing a picture in two interleaved sets of lines; faults show as jagged diagonals.",
+  "section": "indianhead",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "term": "IRE",
+  "definition": "A video level scale on which 100 is full white. Black sat at 7.5 in North American analog video.",
+  "section": "bars",
+  "source_url": "https://www.tvtechnology.com/miscellaneous/transition-to-digital-inside-color-bars"
+ },
+ {
+  "term": "Keystone correction",
+  "definition": "Digital reshaping of a projected trapezoid into a rectangle, by scaling the picture unevenly.",
+  "section": "setup",
+  "source_url": "https://www.projectorcentral.com/Avoid-the-Zoid.htm"
+ },
+ {
+  "term": "LED wall template",
+  "definition": "An image that gives an LED wall's resolution and marks its origin pixel, used when setting up the wall's processors.",
+  "section": "now",
+  "source_url": "https://plsn.com/articles/video-digerati/video-testing-images/"
+ },
+ {
+  "term": "Letterbox",
+  "definition": "A black bar on white, used to show poor low-frequency response as a sideways smear.",
+  "section": "basics",
+  "source_url": "https://archive.bvws.org.uk/thevalvepage/tvyears/articals/testcard_c/testcard_c.htm"
+ },
+ {
+  "term": "Library music",
+  "definition": "Music recorded for use in film, TV, advertising and radio.",
+  "section": "music",
+  "source_url": "https://www.caughtbytheriver.net/2011/04/into-the-music-library/"
+ },
+ {
+  "term": "Line-up tone",
+  "definition": "A steady sine wave at a known level, used to match audio meters between machines.",
+  "section": "bars",
+  "source_url": "https://www.soundonsound.com/techniques/sos-audio-test-files"
+ },
+ {
+  "term": "Linearity",
+  "definition": "How evenly a scan moves across the screen. Poor linearity turns circles into eggs.",
+  "section": "basics",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "term": "Luminance",
+  "definition": "The brightness part of a video signal, mixed mostly from green, then red, then blue.",
+  "section": "bars",
+  "source_url": "https://www.tvtechnology.com/miscellaneous/transition-to-digital-the-color-bars-puzzle"
+ },
+ {
+  "term": "Mire",
+  "definition": "The French name for a test card.",
+  "section": "world",
+  "source_url": "https://www.vivelapub.fr/retrospective-la-mire-tv/"
+ },
+ {
+  "term": "Monoscope",
+  "definition": "A tube with one picture printed on a metal plate inside it, scanned by an electron beam to make a video signal.",
+  "section": "history",
+  "source_url": "https://www.worldradiohistory.com/ARCHIVE-RCA/RCA-Review/RCA-Review-1938-Apr.pdf"
+ },
+ {
+  "term": "Monoscopio",
+  "definition": "The Italian name for a test card, and for the device that generated it.",
+  "section": "world",
+  "source_url": "https://www.geopop.it/monoscopio-rai-anni-60-a-cosa-serve-cose-come-si-usa/"
+ },
+ {
+  "term": "Multiburst",
+  "definition": "A row of fine line groups at rising frequencies that shows how much detail a system passes.",
+  "section": "world",
+  "source_url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_application/application_notes/7bm25/7BM25_0E.pdf"
+ },
+ {
+  "term": "Needletime",
+  "definition": "The British system that limited how many hours of commercial records a broadcaster could play.",
+  "section": "music",
+  "source_url": "https://core.ac.uk/download/46559416.pdf"
+ },
+ {
+  "term": "Noughts and crosses",
+  "definition": "The British name for tic-tac-toe, the chalk game in the middle of Test Card F.",
+  "section": "bbc",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8356187/test-card-f-generator-electronic"
+ },
+ {
+  "term": "Opacity",
+  "definition": "An early BBC name for a test card drawn on card and shown to a camera.",
+  "section": "basics",
+  "source_url": "https://rewind.thetvroom.com/38764/features/the-history-of-the-bbc-trade-test-transmission-part-1-4/"
+ },
+ {
+  "term": "Origin code",
+  "definition": "Letters on a card naming the studio or transmitter, such as GNSO for Monte Generoso in Switzerland.",
+  "section": "world",
+  "source_url": "https://blog.nationalmuseum.ch/en/2021/07/television-test-card-distant-memory-of-the-nightly-broadcast-shutdown/"
+ },
+ {
+  "term": "Overscan",
+  "definition": "Cropping the edges of the picture and enlarging the rest to fill the screen.",
+  "section": "setup",
+  "source_url": "https://www.engadget.com/2010-05-27-hd-101-overscan-and-why-all-tvs-do-it.html"
+ },
+ {
+  "term": "Pages from Ceefax",
+  "definition": "Teletext pages shown as ordinary television with music. By May 1983 they routinely filled gaps the BBC test card had covered.",
+  "section": "bbc",
+  "source_url": "https://rewind.thetvroom.com/38912/features/the-bbc-test-card-and-in-vision-teletext/"
+ },
+ {
+  "term": "Phasmajector",
+  "definition": "DuMont's name for its fixed-picture tube, from Greek for image emitter.",
+  "section": "history",
+  "source_url": "https://www.rfcafe.com/references/radio-craft/du-mont-television-system-radio-craft-april-1938.htm"
+ },
+ {
+  "term": "PLUGE",
+  "definition": "A black-level test signal with stripes just below and just above black. The ITU derives the name from Picture Line Up Generating Equipment.",
+  "section": "bars",
+  "source_url": "https://itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.814-3-201712-I!!PDF-E.pdf"
+ },
+ {
+  "term": "PM5540",
+  "definition": "The black-and-white Philips generator, with a circle about 75 percent of picture height.",
+  "section": "world",
+  "source_url": "https://tubedata.altanatubes.com.br/other/sos/Philips_TV-MeasuringEquipment_1980.pdf"
+ },
+ {
+  "term": "PM5543",
+  "definition": "An optional text unit for the PM5544 that wrote two short rows of characters, for the station or channel name.",
+  "section": "world",
+  "source_url": "https://tubedata.altanatubes.com.br/other/sos/Philips_TV-MeasuringEquipment_1980.pdf"
+ },
+ {
+  "term": "PM5544",
+  "definition": "Philips' combined color and monochrome pattern generator, and the name most people use for the circle pattern it makes.",
+  "section": "world",
+  "source_url": "https://tubedata.altanatubes.com.br/other/sos/Philips_TV-MeasuringEquipment_1980.pdf"
+ },
+ {
+  "term": "PM5644",
+  "definition": "A later Philips generator that stored its pattern in memory chips and came in PAL, SECAM, NTSC and PAL-M versions.",
+  "section": "world",
+  "source_url": "https://www.mattmillman.com/a-quick-look-at-some-pattern-generators-pm5631-pm5644/"
+ },
+ {
+  "term": "PPL",
+  "definition": "Phonographic Performance Limited, formed in 1934 to license the public playing of records.",
+  "section": "music",
+  "source_url": "https://core.ac.uk/download/46559416.pdf"
+ },
+ {
+  "term": "PQ",
+  "definition": "The other HDR system in the ITU's bars; its 58 percent bars match 75 percent HLG at the 1,000 cd/m2 reference.",
+  "section": "bars",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2111-3-202505-I!!PDF-E.pdf"
+ },
+ {
+  "term": "Resolution wedge",
+  "definition": "Converging lines with numbers alongside; the point where they blend gives the resolution in lines.",
+  "section": "basics",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "term": "Ringing",
+  "definition": "Evenly spaced ghost lines after a sharp edge, caused by over-compensated circuits.",
+  "section": "indianhead",
+  "source_url": "https://www.rfcafe.com/references/radio-news/television-test-pattern-january-1949-radio-television-news.htm"
+ },
+ {
+  "term": "RMA chart",
+  "definition": "A resolution chart designed by the American Radio Manufacturers Association to standardize resolution measurement. One version is dated 1946.",
+  "section": "history",
+  "source_url": "https://core.ac.uk/download/36707752.pdf"
+ },
+ {
+  "term": "Secondary emission",
+  "definition": "Electrons knocked out of a surface by an electron beam. Aluminum oxide and carbon give off different amounts, which is how a monoscope makes a picture.",
+  "section": "history",
+  "source_url": "https://www.worldradiohistory.com/ARCHIVE-RCA/RCA-Review/RCA-Review-1938-Apr.pdf"
+ },
+ {
+  "term": "Service Information",
+  "definition": "A daily bulletin, usually two or three minutes, about transmitters and the day's trade test films.",
+  "section": "music",
+  "source_url": "https://testcardcircle.org.uk/ttcf.html"
+ },
+ {
+  "term": "Siemens star",
+  "definition": "A star pattern that gets finer toward the center, used to measure how much fine detail a camera or lens keeps.",
+  "section": "setup",
+  "source_url": "https://docs.imatest.com/docs/starchart"
+ },
+ {
+  "term": "Sign-off",
+  "definition": "The American name for the end of the broadcast day, when a station must also identify itself.",
+  "section": "signoff",
+  "source_url": "https://codes.findlaw.com/cfr/title-47-telecommunication/cfr-sect-47-73-1201/"
+ },
+ {
+  "term": "Snow",
+  "definition": "The random dots an analog set shows on an empty channel, made of circuit noise, stray radio and a trace of cosmic background radiation.",
+  "section": "now",
+  "source_url": "https://www.howtogeek.com/840090/why-dont-tvs-have-static-and-white-noise-anymore/"
+ },
+ {
+  "term": "Sporadic E",
+  "definition": "Patches of ionization high in the atmosphere that can bounce TV signals up to about 1,400 miles.",
+  "section": "world",
+  "source_url": "https://hackaday.com/2015/11/18/tv-going-the-distance-propagation"
+ },
+ {
+  "term": "Station identification",
+  "definition": "The announcement US stations must make hourly and at the beginning and end of each period of operation.",
+  "section": "signoff",
+  "source_url": "https://codes.findlaw.com/cfr/title-47-telecommunication/cfr-sect-47-73-1201/"
+ },
+ {
+  "term": "T05",
+  "definition": "A Telefunken monoscope card, largely gone from West Germany by the mid-1970s and used in Austria to the early 1980s.",
+  "section": "world",
+  "source_url": "https://ing-sat.hu/tv-dx-amateurs/podani.htm"
+ },
+ {
+  "term": "Test card",
+  "definition": "A still picture with known shapes and tones, sent through a television system to show what the system does to it.",
+  "section": "basics",
+  "source_url": "https://archive.bvws.org.uk/thevalvepage/tvyears/articals/testcard_c/testcard_c.htm"
+ },
+ {
+  "term": "TK-1",
+  "definition": "RCA's monoscope unit, in which the Indian-head pattern was introduced in 1939.",
+  "section": "indianhead",
+  "source_url": "https://davidsarnoff.tcnj.edu/?p=1108"
+ },
+ {
+  "term": "Trade test color film",
+  "definition": "A short documentary the BBC showed so shops could demonstrate color sets.",
+  "section": "music",
+  "source_url": "https://testcardcircle.org.uk/ttcf.html"
+ },
+ {
+  "term": "Trade test transmission",
+  "definition": "A broadcast put out for engineers and the retail trade, not for viewers, usually a test card with tone or music.",
+  "section": "bbc",
+  "source_url": "https://www.countrylife.co.uk/out-and-about/curious-questions-which-person-has-spent-the-most-time-on-tv-273670"
+ },
+ {
+  "term": "Tuning signal",
+  "definition": "A simple image shown before programs so viewers could set their controls.",
+  "section": "basics",
+  "source_url": "https://rewind.thetvroom.com/38764/features/the-history-of-the-bbc-trade-test-transmission-part-1-4/"
+ },
+ {
+  "term": "TV DX",
+  "definition": "The hobby of receiving television from as far away as possible.",
+  "section": "world",
+  "source_url": "https://hackaday.com/2015/11/18/tv-going-the-distance-propagation"
+ },
+ {
+  "term": "UEIT",
+  "definition": "The Soviet universal electrical test table, proposed in 1970 as one chart for both color and black-and-white sets.",
+  "section": "world",
+  "source_url": "https://vidachestvo.ru/images/9/90/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0.pdf"
+ },
+ {
+  "term": "Vectorscope",
+  "definition": "A scope that plots color only: distance from the center is saturation, angle is hue.",
+  "section": "bars",
+  "source_url": "https://www.tvtechnology.com/news/video-waveform-analysis-made-easy"
+ },
+ {
+  "term": "Video range",
+  "definition": "8-bit video coding with black at 16 and white at 235, as opposed to 0 and 255 on most computers.",
+  "section": "setup",
+  "source_url": "https://www.portrait.com/resource-center/understanding-video-range-vs-full-range-levels/"
+ },
+ {
+  "term": "Waveform monitor",
+  "definition": "A scope that plots video brightness, turning color bars into a staircase.",
+  "section": "bars",
+  "source_url": "https://tedium.co/2020/06/23/television-test-patterns-history"
+ },
+ {
+  "term": "Zone plate",
+  "definition": "A test pattern that sweeps through fine detail in two directions at once, exposing coding and sampling faults.",
+  "section": "world",
+  "source_url": "https://journal.smpte.org/periodicals/SMPTE%20Journal/88/11/7/"
+ }
+]
