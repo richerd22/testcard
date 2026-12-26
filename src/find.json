@@ -1,0 +1,92 @@
+{
+ "name": "The Test Card",
+ "titles": {
+  "bars": "TV color bars: what they are for and who invented them",
+  "basics": "What a TV test card is, and why stations showed one",
+  "bbc": "The BBC test card girl and clown: Test Card F",
+  "history": "The first TV images: Stooky Bill, Felix, tuning signals",
+  "indianhead": "The Indian-head test pattern: who drew it and why",
+  "music": "Test card music: who chose it and who played it",
+  "now": "Where TV test cards went, and what static was",
+  "setup": "How to set up a TV with a test pattern",
+  "signoff": "When TV signed off at night: anthems and closedown",
+  "world": "Test cards around the world: the Philips circle and others"
+ },
+ "noticed": [
+  [
+   "The girl with the clown",
+   "/bbc/#why-a-child-a-clown-and-a-game-of-noughts-and-crosses"
+  ],
+  [
+   "Seven colored stripes",
+   "/bars/#why-are-the-seven-bars-in-that-order"
+  ],
+  [
+   "That long beeeep",
+   "/bars/#what-is-the-tone-that-plays-with-color-bars"
+  ],
+  [
+   "The anthem played, then nothing",
+   "/signoff/#why-did-american-stations-play-the-national-anthem-at-sign-off"
+  ],
+  [
+   "Snow on the screen",
+   "/now/#what-was-tv-static-and-where-did-it-go"
+  ],
+  [
+   "Who's the man in the headdress?",
+   "/indianhead/#who-drew-the-indian-head-test-pattern"
+  ],
+  [
+   "There was music over a still picture",
+   "/music/#why-was-there-music-over-the-test-card-at-all"
+  ],
+  [
+   "The first star was a cartoon cat",
+   "/history/#why-was-felix-the-cat-on-early-television"
+  ],
+  [
+   "My TV looks too bright",
+   "/setup/#how-do-you-set-brightness-and-contrast-with-a-test-pattern"
+  ],
+  [
+   "TV told me to go to bed",
+   "/signoff/#why-did-tv-tell-viewers-to-switch-off-their-sets"
+  ],
+  [
+   "There's a purple patch in the corner",
+   "/bars/#what-are-the-odd-purple-and-blue-patches-and-what-is-pluge"
+  ],
+  [
+   "It's on a T-shirt now",
+   "/indianhead/#why-does-it-still-turn-up-everywhere"
+  ]
+ ],
+ "headings": {
+  "basics": {
+   "what-replaced-the-test-card": "What replaced the TV test card?"
+  },
+  "music": {
+   "who-chose-the-music": "Who chose the test card music?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "music": [
+   {
+    "at": "who-was-playing-on-the-test-card",
+    "name": "The Library",
+    "url": "https://library.cold.fyi/screen/#what-music-was-played-on-the-bbc-test-card",
+    "text": "What music was played on the BBC test card?"
+   }
+  ],
+  "bars": [
+   {
+    "at": "what-is-the-tone-that-plays-with-color-bars",
+    "name": "The Countdown",
+    "url": "https://countdown.cold.fyi/leader/#what-is-the-2-pop",
+    "text": "What is the 2-pop?"
+   }
+  ]
+ }
+}
